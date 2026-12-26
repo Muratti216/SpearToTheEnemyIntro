@@ -1,0 +1,5216 @@
+fileFormatVersion: 2
+guid: 182ee91e57dc7144b81bdba8d1580e55
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 91149932237339877
+    second: spritesheet (1) 1_0
+  - first:
+      213: 3059506931088884704
+    second: spritesheet (1) 1_1
+  - first:
+      213: 5472363803674613733
+    second: spritesheet (1) 1_2
+  - first:
+      213: -2512464675339932799
+    second: spritesheet (1) 1_3
+  - first:
+      213: 5607868786997402010
+    second: spritesheet (1) 1_4
+  - first:
+      213: 7831092812548080035
+    second: spritesheet (1) 1_5
+  - first:
+      213: 5287424542190219832
+    second: spritesheet (1) 1_6
+  - first:
+      213: 1883054593516632122
+    second: spritesheet (1) 1_7
+  - first:
+      213: -3867364236566025926
+    second: spritesheet (1) 1_8
+  - first:
+      213: 5805857099761969612
+    second: spritesheet (1) 1_9
+  - first:
+      213: -2861616847116445489
+    second: spritesheet (1) 1_10
+  - first:
+      213: 2051205959015221185
+    second: spritesheet (1) 1_11
+  - first:
+      213: -7129954217826992861
+    second: spritesheet (1) 1_12
+  - first:
+      213: -723597996710439354
+    second: spritesheet (1) 1_13
+  - first:
+      213: 7946655599880655936
+    second: spritesheet (1) 1_14
+  - first:
+      213: 5177632203596883026
+    second: spritesheet (1) 1_15
+  - first:
+      213: 1358859754389355529
+    second: spritesheet (1) 1_16
+  - first:
+      213: 5979779963280787983
+    second: spritesheet (1) 1_17
+  - first:
+      213: 1829221684241741206
+    second: spritesheet (1) 1_18
+  - first:
+      213: 285473783676291028
+    second: spritesheet (1) 1_19
+  - first:
+      213: -8685766611190780544
+    second: spritesheet (1) 1_20
+  - first:
+      213: -5469357459508838801
+    second: spritesheet (1) 1_21
+  - first:
+      213: -8148500484017865298
+    second: spritesheet (1) 1_22
+  - first:
+      213: 895768180994536910
+    second: spritesheet (1) 1_23
+  - first:
+      213: 6401664720175442866
+    second: spritesheet (1) 1_24
+  - first:
+      213: -1671225675055019214
+    second: spritesheet (1) 1_25
+  - first:
+      213: -7353935452144934646
+    second: spritesheet (1) 1_26
+  - first:
+      213: -5233082519367546717
+    second: spritesheet (1) 1_27
+  - first:
+      213: -4800588237469598111
+    second: spritesheet (1) 1_28
+  - first:
+      213: -524205328352184994
+    second: spritesheet (1) 1_29
+  - first:
+      213: -7130043885403612986
+    second: spritesheet (1) 1_30
+  - first:
+      213: 3403383854418762705
+    second: spritesheet (1) 1_31
+  - first:
+      213: -3702763778299961189
+    second: spritesheet (1) 1_32
+  - first:
+      213: -2941695108015640671
+    second: spritesheet (1) 1_33
+  - first:
+      213: 8854347917084686354
+    second: spritesheet (1) 1_34
+  - first:
+      213: -803807066165546799
+    second: spritesheet (1) 1_35
+  - first:
+      213: -5706364602224051898
+    second: spritesheet (1) 1_36
+  - first:
+      213: -8659407843487343750
+    second: spritesheet (1) 1_37
+  - first:
+      213: 951838002955629085
+    second: spritesheet (1) 1_38
+  - first:
+      213: 5915884808217926584
+    second: spritesheet (1) 1_39
+  - first:
+      213: -454058651423052418
+    second: spritesheet (1) 1_40
+  - first:
+      213: 211795217390568138
+    second: spritesheet (1) 1_41
+  - first:
+      213: 415121914145316465
+    second: spritesheet (1) 1_42
+  - first:
+      213: -5227448650413398367
+    second: spritesheet (1) 1_43
+  - first:
+      213: -9161580991672644551
+    second: spritesheet (1) 1_44
+  - first:
+      213: 5839176469738862694
+    second: spritesheet (1) 1_45
+  - first:
+      213: -2605875535331479127
+    second: spritesheet (1) 1_46
+  - first:
+      213: -3485239240531472546
+    second: spritesheet (1) 1_47
+  - first:
+      213: 1044080384100864801
+    second: spritesheet (1) 1_48
+  - first:
+      213: -4157046077142885883
+    second: spritesheet (1) 1_49
+  - first:
+      213: -1094809391711712780
+    second: spritesheet (1) 1_50
+  - first:
+      213: 9107029676223596581
+    second: spritesheet (1) 1_51
+  - first:
+      213: 6923198715197038336
+    second: spritesheet (1) 1_52
+  - first:
+      213: -6053438390913130485
+    second: spritesheet (1) 1_53
+  - first:
+      213: -2678216837840999152
+    second: spritesheet (1) 1_54
+  - first:
+      213: -7944886833619394547
+    second: spritesheet (1) 1_55
+  - first:
+      213: -4339749695241466838
+    second: spritesheet (1) 1_56
+  - first:
+      213: 5099226415573066315
+    second: spritesheet (1) 1_57
+  - first:
+      213: 184894943134186371
+    second: spritesheet (1) 1_58
+  - first:
+      213: -7750892961761522556
+    second: spritesheet (1) 1_59
+  - first:
+      213: -773558365382139324
+    second: spritesheet (1) 1_60
+  - first:
+      213: -3966165621101826437
+    second: spritesheet (1) 1_61
+  - first:
+      213: -4741683891368509045
+    second: spritesheet (1) 1_62
+  - first:
+      213: -6209351946507572135
+    second: spritesheet (1) 1_63
+  - first:
+      213: 3827919815954031358
+    second: spritesheet (1) 1_64
+  - first:
+      213: -7779208640423212310
+    second: spritesheet (1) 1_65
+  - first:
+      213: 4777854893060657352
+    second: spritesheet (1) 1_66
+  - first:
+      213: -6366704714830860131
+    second: spritesheet (1) 1_67
+  - first:
+      213: -2938882531718444956
+    second: spritesheet (1) 1_68
+  - first:
+      213: 832739734540741454
+    second: spritesheet (1) 1_69
+  - first:
+      213: -4259318387559394210
+    second: spritesheet (1) 1_70
+  - first:
+      213: -8256397203587790582
+    second: spritesheet (1) 1_71
+  - first:
+      213: 3780125687760250114
+    second: spritesheet (1) 1_72
+  - first:
+      213: 6705293898320900092
+    second: spritesheet (1) 1_73
+  - first:
+      213: 1323221086950752564
+    second: spritesheet (1) 1_74
+  - first:
+      213: -8855562647568730662
+    second: spritesheet (1) 1_75
+  - first:
+      213: -3065285194994731386
+    second: spritesheet (1) 1_76
+  - first:
+      213: 3863656057894876962
+    second: spritesheet (1) 1_77
+  - first:
+      213: 7914500311495744735
+    second: spritesheet (1) 1_78
+  - first:
+      213: 9191804032559036535
+    second: spritesheet (1) 1_79
+  - first:
+      213: -8236606139551964397
+    second: spritesheet (1) 1_80
+  - first:
+      213: 2432732659615203552
+    second: spritesheet (1) 1_81
+  - first:
+      213: 814537659979970133
+    second: spritesheet (1) 1_82
+  - first:
+      213: -1145651809784330640
+    second: spritesheet (1) 1_83
+  - first:
+      213: -1718638952789680016
+    second: spritesheet (1) 1_84
+  - first:
+      213: 518059910331773392
+    second: spritesheet (1) 1_85
+  - first:
+      213: -7031079642659271393
+    second: spritesheet (1) 1_86
+  - first:
+      213: -6203582803672817855
+    second: spritesheet (1) 1_87
+  - first:
+      213: -3225400095493328344
+    second: spritesheet (1) 1_88
+  - first:
+      213: -1585608426634854573
+    second: spritesheet (1) 1_89
+  - first:
+      213: 8613219805117355970
+    second: spritesheet (1) 1_90
+  - first:
+      213: -2809581116489685528
+    second: spritesheet (1) 1_91
+  - first:
+      213: -8319814770299858676
+    second: spritesheet (1) 1_92
+  - first:
+      213: 3237045359856679744
+    second: spritesheet (1) 1_93
+  - first:
+      213: 1678811992469702191
+    second: spritesheet (1) 1_94
+  - first:
+      213: 6925168254310650860
+    second: spritesheet (1) 1_95
+  - first:
+      213: -8563741355728631757
+    second: spritesheet (1) 1_96
+  - first:
+      213: 8775560199566604042
+    second: spritesheet (1) 1_97
+  - first:
+      213: -6796505764401712578
+    second: spritesheet (1) 1_98
+  - first:
+      213: -8705759108930824043
+    second: spritesheet (1) 1_99
+  - first:
+      213: 7055558240606034943
+    second: spritesheet (1) 1_100
+  - first:
+      213: -4679827610207651881
+    second: spritesheet (1) 1_101
+  - first:
+      213: -4132046135444750726
+    second: spritesheet (1) 1_102
+  - first:
+      213: 2204991393843816977
+    second: spritesheet (1) 1_103
+  - first:
+      213: 6991682202606314059
+    second: spritesheet (1) 1_104
+  - first:
+      213: -914566037185215995
+    second: spritesheet (1) 1_105
+  - first:
+      213: 6969444619926621408
+    second: spritesheet (1) 1_106
+  - first:
+      213: -3982627917601775549
+    second: spritesheet (1) 1_107
+  - first:
+      213: 3643783184434092979
+    second: spritesheet (1) 1_108
+  - first:
+      213: -1048899273050886651
+    second: spritesheet (1) 1_109
+  - first:
+      213: -1642788423048119442
+    second: spritesheet (1) 1_110
+  - first:
+      213: -4013555553111734210
+    second: spritesheet (1) 1_111
+  - first:
+      213: 5009128947141928472
+    second: spritesheet (1) 1_112
+  - first:
+      213: -641774798439024541
+    second: spritesheet (1) 1_113
+  - first:
+      213: 1596178943383190415
+    second: spritesheet (1) 1_114
+  - first:
+      213: 2152980163961988017
+    second: spritesheet (1) 1_115
+  - first:
+      213: 1236403536269977446
+    second: spritesheet (1) 1_116
+  - first:
+      213: 2713386333246706274
+    second: spritesheet (1) 1_117
+  - first:
+      213: 8221444693893647481
+    second: spritesheet (1) 1_118
+  - first:
+      213: 7752407715589376071
+    second: spritesheet (1) 1_119
+  - first:
+      213: 2612198187156512907
+    second: spritesheet (1) 1_120
+  - first:
+      213: 8902987461464661375
+    second: spritesheet (1) 1_121
+  - first:
+      213: -7283274726572783423
+    second: spritesheet (1) 1_122
+  - first:
+      213: 7326706077846846111
+    second: spritesheet (1) 1_123
+  - first:
+      213: -7682591413893606862
+    second: spritesheet (1) 1_124
+  - first:
+      213: 843531505448238593
+    second: spritesheet (1) 1_125
+  - first:
+      213: 8307061005128140909
+    second: spritesheet (1) 1_126
+  - first:
+      213: -8671178623218733833
+    second: spritesheet (1) 1_127
+  - first:
+      213: 8314233155982712206
+    second: spritesheet (1) 1_128
+  - first:
+      213: 412217556505690472
+    second: spritesheet (1) 1_129
+  - first:
+      213: 5273580164661633856
+    second: spritesheet (1) 1_130
+  - first:
+      213: -7294440076697962514
+    second: spritesheet (1) 1_131
+  - first:
+      213: 8729544847951455276
+    second: spritesheet (1) 1_132
+  - first:
+      213: -9152194666084812548
+    second: spritesheet (1) 1_133
+  - first:
+      213: 5455845016288503193
+    second: spritesheet (1) 1_134
+  - first:
+      213: 4641214872762763315
+    second: spritesheet (1) 1_135
+  - first:
+      213: -3424368848735528979
+    second: spritesheet (1) 1_136
+  - first:
+      213: 4316267588858195275
+    second: spritesheet (1) 1_137
+  - first:
+      213: 7504589935751069463
+    second: spritesheet (1) 1_138
+  - first:
+      213: -5274383990708012800
+    second: spritesheet (1) 1_139
+  - first:
+      213: 7292532585252038396
+    second: spritesheet (1) 1_140
+  - first:
+      213: -4763694752763659321
+    second: spritesheet (1) 1_141
+  - first:
+      213: 6083378820090295236
+    second: spritesheet (1) 1_142
+  - first:
+      213: -183879176155302712
+    second: spritesheet (1) 1_143
+  - first:
+      213: 2185474043274856092
+    second: spritesheet (1) 1_144
+  - first:
+      213: 4097901931225918903
+    second: spritesheet (1) 1_145
+  - first:
+      213: 386662292819447933
+    second: spritesheet (1) 1_146
+  - first:
+      213: 7204562601267681254
+    second: spritesheet (1) 1_147
+  - first:
+      213: 5265897585483665584
+    second: spritesheet (1) 1_148
+  - first:
+      213: -7047907834172205988
+    second: spritesheet (1) 1_149
+  - first:
+      213: 3011801871589075474
+    second: spritesheet (1) 1_150
+  - first:
+      213: 7522624624663954739
+    second: spritesheet (1) 1_151
+  - first:
+      213: -6975242053042191421
+    second: spritesheet (1) 1_152
+  - first:
+      213: -430129145731298462
+    second: spritesheet (1) 1_153
+  - first:
+      213: 247342733498243092
+    second: spritesheet (1) 1_154
+  - first:
+      213: 18776635984723713
+    second: spritesheet (1) 1_155
+  - first:
+      213: 8156710448873891637
+    second: spritesheet (1) 1_156
+  - first:
+      213: -5269036038259190411
+    second: spritesheet (1) 1_157
+  - first:
+      213: -1188767052851189124
+    second: spritesheet (1) 1_158
+  - first:
+      213: -1555101781373023136
+    second: spritesheet (1) 1_159
+  - first:
+      213: -794402680557204841
+    second: spritesheet (1) 1_160
+  - first:
+      213: -4527856227830008994
+    second: spritesheet (1) 1_161
+  - first:
+      213: -6265573874616965104
+    second: spritesheet (1) 1_162
+  - first:
+      213: 486402875564440868
+    second: spritesheet (1) 1_163
+  - first:
+      213: -2024781699515890215
+    second: spritesheet (1) 1_164
+  - first:
+      213: -3693042223594787279
+    second: spritesheet (1) 1_165
+  - first:
+      213: -7428192256898748133
+    second: spritesheet (1) 1_166
+  - first:
+      213: -6784767039005198185
+    second: spritesheet (1) 1_167
+  - first:
+      213: -1681753603318415123
+    second: spritesheet (1) 1_168
+  - first:
+      213: -4714703731765197814
+    second: spritesheet (1) 1_169
+  - first:
+      213: 2683968019767475388
+    second: spritesheet (1) 1_170
+  - first:
+      213: 2614754519046929661
+    second: spritesheet (1) 1_171
+  - first:
+      213: -5114876371733653310
+    second: spritesheet (1) 1_172
+  - first:
+      213: 5443205249982125577
+    second: spritesheet (1) 1_173
+  - first:
+      213: 8611173521514196528
+    second: spritesheet (1) 1_174
+  - first:
+      213: -6074658078980111742
+    second: spritesheet (1) 1_175
+  - first:
+      213: 1597184226601816576
+    second: spritesheet (1) 1_176
+  - first:
+      213: -1026167140883347892
+    second: spritesheet (1) 1_177
+  - first:
+      213: -4663676192673741772
+    second: spritesheet (1) 1_178
+  - first:
+      213: -7955401136172361872
+    second: spritesheet (1) 1_179
+  - first:
+      213: -7651197081536329603
+    second: spritesheet (1) 1_180
+  - first:
+      213: -2537890880392366901
+    second: spritesheet (1) 1_181
+  - first:
+      213: -7571752842896627151
+    second: spritesheet (1) 1_182
+  - first:
+      213: -535432952913239278
+    second: spritesheet (1) 1_183
+  - first:
+      213: 2184151911125771954
+    second: spritesheet (1) 1_184
+  - first:
+      213: -8263788700165980935
+    second: spritesheet (1) 1_185
+  - first:
+      213: -8228838778689598108
+    second: spritesheet (1) 1_186
+  - first:
+      213: 7064492261820751923
+    second: spritesheet (1) 1_187
+  - first:
+      213: 7683458128981568833
+    second: spritesheet (1) 1_188
+  - first:
+      213: -5091438585055757579
+    second: spritesheet (1) 1_189
+  - first:
+      213: 8262349066716611280
+    second: spritesheet (1) 1_190
+  - first:
+      213: 8569462306738011619
+    second: spritesheet (1) 1_191
+  - first:
+      213: -1746207425472482576
+    second: spritesheet (1) 1_192
+  - first:
+      213: -5883657838657965277
+    second: spritesheet (1) 1_193
+  - first:
+      213: -3383447769408442960
+    second: spritesheet (1) 1_194
+  - first:
+      213: 1166769608537491249
+    second: spritesheet (1) 1_195
+  - first:
+      213: -3312211168251926057
+    second: spritesheet (1) 1_196
+  - first:
+      213: 7180134785731275160
+    second: spritesheet (1) 1_197
+  - first:
+      213: 7213052280163031261
+    second: spritesheet (1) 1_198
+  - first:
+      213: 6841564488856316501
+    second: spritesheet (1) 1_199
+  - first:
+      213: -4933170398140809338
+    second: spritesheet (1) 1_200
+  - first:
+      213: 7375172999958363512
+    second: spritesheet (1) 1_201
+  - first:
+      213: -3631803358743160991
+    second: spritesheet (1) 1_202
+  - first:
+      213: 6277802198962563175
+    second: spritesheet (1) 1_203
+  - first:
+      213: 3360044324369021835
+    second: spritesheet (1) 1_204
+  - first:
+      213: -7349874308351951302
+    second: spritesheet (1) 1_205
+  - first:
+      213: 1877525539856965582
+    second: spritesheet (1) 1_206
+  - first:
+      213: -7336376391398027046
+    second: spritesheet (1) 1_207
+  - first:
+      213: -7054346895355681939
+    second: spritesheet (1) 1_208
+  - first:
+      213: -4704569631029980337
+    second: spritesheet (1) 1_209
+  - first:
+      213: 7300014358494730541
+    second: spritesheet (1) 1_210
+  - first:
+      213: 7050305468193218476
+    second: spritesheet (1) 1_211
+  - first:
+      213: -1675696801647914653
+    second: spritesheet (1) 1_212
+  - first:
+      213: 1917601614335655607
+    second: spritesheet (1) 1_213
+  - first:
+      213: -8839659242945740969
+    second: spritesheet (1) 1_214
+  - first:
+      213: -4871991777825332532
+    second: spritesheet (1) 1_215
+  - first:
+      213: 9135907628400673037
+    second: spritesheet (1) 1_216
+  - first:
+      213: -3420230594250130824
+    second: spritesheet (1) 1_217
+  - first:
+      213: 6632725982745962325
+    second: spritesheet (1) 1_218
+  - first:
+      213: -4414957996663650581
+    second: spritesheet (1) 1_219
+  - first:
+      213: -4158107179534021208
+    second: spritesheet (1) 1_220
+  - first:
+      213: 3889618384450067139
+    second: spritesheet (1) 1_221
+  - first:
+      213: -5095861191944608544
+    second: spritesheet (1) 1_222
+  - first:
+      213: -3292747954163279483
+    second: spritesheet (1) 1_223
+  - first:
+      213: -7917462798589643723
+    second: spritesheet (1) 1_224
+  - first:
+      213: 2575529167238473416
+    second: spritesheet (1) 1_225
+  - first:
+      213: -5622916870293191176
+    second: spritesheet (1) 1_226
+  - first:
+      213: 4169514212389995789
+    second: spritesheet (1) 1_227
+  - first:
+      213: -7099020693866531250
+    second: spritesheet (1) 1_228
+  - first:
+      213: 4592138431587829340
+    second: spritesheet (1) 1_229
+  - first:
+      213: 2494095739626969299
+    second: spritesheet (1) 1_230
+  - first:
+      213: -789676491917902935
+    second: spritesheet (1) 1_231
+  - first:
+      213: -3720150177199020489
+    second: spritesheet (1) 1_232
+  - first:
+      213: -2356626006905097152
+    second: spritesheet (1) 1_233
+  - first:
+      213: -4317242241297518442
+    second: spritesheet (1) 1_234
+  - first:
+      213: 8437779928078496616
+    second: spritesheet (1) 1_235
+  - first:
+      213: 4019336628879974296
+    second: spritesheet (1) 1_236
+  - first:
+      213: 7929015649114126008
+    second: spritesheet (1) 1_237
+  - first:
+      213: 6747438676213820370
+    second: spritesheet (1) 1_238
+  - first:
+      213: 8538097511400291531
+    second: spritesheet (1) 1_239
+  - first:
+      213: -4489999427556461587
+    second: spritesheet (1) 1_240
+  - first:
+      213: -5157325882147055764
+    second: spritesheet (1) 1_241
+  - first:
+      213: 4517568369831289496
+    second: spritesheet (1) 1_242
+  - first:
+      213: -6977358566993354444
+    second: spritesheet (1) 1_243
+  - first:
+      213: 6584921082945747765
+    second: spritesheet (1) 1_244
+  - first:
+      213: -2920255897324359987
+    second: spritesheet (1) 1_245
+  - first:
+      213: 1174349205474625133
+    second: spritesheet (1) 1_246
+  - first:
+      213: 2749780858337624556
+    second: spritesheet (1) 1_247
+  - first:
+      213: -7035758377327341577
+    second: spritesheet (1) 1_248
+  - first:
+      213: 3489856735202660528
+    second: spritesheet (1) 1_249
+  - first:
+      213: -3999727753617371643
+    second: spritesheet (1) 1_250
+  - first:
+      213: 4841000996846425743
+    second: spritesheet (1) 1_251
+  - first:
+      213: -6646356688749924832
+    second: spritesheet (1) 1_252
+  - first:
+      213: -1903344777563091055
+    second: spritesheet (1) 1_253
+  - first:
+      213: 3004754120321227099
+    second: spritesheet (1) 1_254
+  - first:
+      213: 6325127593743810050
+    second: spritesheet (1) 1_255
+  - first:
+      213: 6391995194476781299
+    second: spritesheet (1) 1_256
+  - first:
+      213: 2123268369580722070
+    second: spritesheet (1) 1_257
+  - first:
+      213: -6996150366375175795
+    second: spritesheet (1) 1_258
+  - first:
+      213: -8219548084808121789
+    second: spritesheet (1) 1_259
+  - first:
+      213: -249813047808789201
+    second: spritesheet (1) 1_260
+  - first:
+      213: -5242931691329942435
+    second: spritesheet (1) 1_261
+  - first:
+      213: -5525861157620492829
+    second: spritesheet (1) 1_262
+  - first:
+      213: 1433903930445751052
+    second: spritesheet (1) 1_263
+  - first:
+      213: -2388560329098832115
+    second: spritesheet (1) 1_264
+  - first:
+      213: -7358084155043966306
+    second: spritesheet (1) 1_265
+  - first:
+      213: -3828603346055481970
+    second: spritesheet (1) 1_266
+  - first:
+      213: -7597047328704572121
+    second: spritesheet (1) 1_267
+  - first:
+      213: 4719426607686329345
+    second: spritesheet (1) 1_268
+  - first:
+      213: -3756079660898738388
+    second: spritesheet (1) 1_269
+  - first:
+      213: -1737273638118002889
+    second: spritesheet (1) 1_270
+  - first:
+      213: 8560642898534875755
+    second: spritesheet (1) 1_271
+  - first:
+      213: -8601270227299663619
+    second: spritesheet (1) 1_272
+  - first:
+      213: -6073689404812366973
+    second: spritesheet (1) 1_273
+  - first:
+      213: 1556524743255568794
+    second: spritesheet (1) 1_274
+  - first:
+      213: 8227641173333399701
+    second: spritesheet (1) 1_275
+  - first:
+      213: -7004432255651161732
+    second: spritesheet (1) 1_276
+  - first:
+      213: -8003561750596691601
+    second: spritesheet (1) 1_277
+  - first:
+      213: 6691839580644804260
+    second: spritesheet (1) 1_278
+  - first:
+      213: 6481298459660922424
+    second: spritesheet (1) 1_279
+  - first:
+      213: 2922802084681193252
+    second: spritesheet (1) 1_280
+  - first:
+      213: 4180202319097858502
+    second: spritesheet (1) 1_281
+  - first:
+      213: -2653522702535457827
+    second: spritesheet (1) 1_282
+  - first:
+      213: -4308461381137520944
+    second: spritesheet (1) 1_283
+  - first:
+      213: -693393034923857383
+    second: spritesheet (1) 1_284
+  - first:
+      213: 5444547360787648867
+    second: spritesheet (1) 1_285
+  - first:
+      213: -2068302132825528805
+    second: spritesheet (1) 1_286
+  - first:
+      213: 461640288375857717
+    second: spritesheet (1) 1_287
+  - first:
+      213: -5138591165864339907
+    second: spritesheet (1) 1_288
+  - first:
+      213: 3302697155394801637
+    second: spritesheet (1) 1_289
+  - first:
+      213: 6175836669296421928
+    second: spritesheet (1) 1_290
+  - first:
+      213: -8878889492719956937
+    second: spritesheet (1) 1_291
+  - first:
+      213: 797545572045053539
+    second: spritesheet (1) 1_292
+  - first:
+      213: 6642144035706007050
+    second: spritesheet (1) 1_293
+  - first:
+      213: -4602672229654954359
+    second: spritesheet (1) 1_294
+  - first:
+      213: 8695134990535258264
+    second: spritesheet (1) 1_295
+  - first:
+      213: 2911242040803434466
+    second: spritesheet (1) 1_296
+  - first:
+      213: 3708579201698298647
+    second: spritesheet (1) 1_297
+  - first:
+      213: 5386449529273175729
+    second: spritesheet (1) 1_298
+  - first:
+      213: 2720065293379104220
+    second: spritesheet (1) 1_299
+  - first:
+      213: 6503896899044850662
+    second: spritesheet (1) 1_300
+  - first:
+      213: 7125329506338555108
+    second: spritesheet (1) 1_301
+  - first:
+      213: -3063100852007621798
+    second: spritesheet (1) 1_302
+  - first:
+      213: 4071159675342950558
+    second: spritesheet (1) 1_303
+  - first:
+      213: 3238432597413306348
+    second: spritesheet (1) 1_304
+  - first:
+      213: -3082448603625952451
+    second: spritesheet (1) 1_305
+  - first:
+      213: 5434734097037876925
+    second: spritesheet (1) 1_306
+  - first:
+      213: 672228867346073771
+    second: spritesheet (1) 1_307
+  - first:
+      213: 4815714217116135997
+    second: spritesheet (1) 1_308
+  - first:
+      213: -8402689873879257908
+    second: spritesheet (1) 1_309
+  - first:
+      213: -377214988149540198
+    second: spritesheet (1) 1_310
+  - first:
+      213: 4103539775753514854
+    second: spritesheet (1) 1_311
+  - first:
+      213: -3355355608630360637
+    second: spritesheet (1) 1_312
+  - first:
+      213: -1571540500206734321
+    second: spritesheet (1) 1_313
+  - first:
+      213: -5589222992593062963
+    second: spritesheet (1) 1_314
+  - first:
+      213: 7156201493500729621
+    second: spritesheet (1) 1_315
+  - first:
+      213: -2851939316080798924
+    second: spritesheet (1) 1_316
+  - first:
+      213: 2174155116052565675
+    second: spritesheet (1) 1_317
+  - first:
+      213: -6888624887541798405
+    second: spritesheet (1) 1_318
+  - first:
+      213: 4870350606639387171
+    second: spritesheet (1) 1_319
+  - first:
+      213: -5155991520799361078
+    second: spritesheet (1) 1_320
+  - first:
+      213: 4552546374681569960
+    second: spritesheet (1) 1_321
+  - first:
+      213: -5781677576667899374
+    second: spritesheet (1) 1_322
+  - first:
+      213: 2561030611814996368
+    second: spritesheet (1) 1_323
+  - first:
+      213: 5115643597122686965
+    second: spritesheet (1) 1_324
+  - first:
+      213: -8814172859896938966
+    second: spritesheet (1) 1_325
+  - first:
+      213: 5529472072699536731
+    second: spritesheet (1) 1_326
+  - first:
+      213: -2930997997175040334
+    second: spritesheet (1) 1_327
+  - first:
+      213: -2444011096874459118
+    second: spritesheet (1) 1_328
+  - first:
+      213: 2084501082722568619
+    second: spritesheet (1) 1_329
+  - first:
+      213: -4278165475465020030
+    second: spritesheet (1) 1_330
+  - first:
+      213: -974095968335467664
+    second: spritesheet (1) 1_331
+  - first:
+      213: 2986343794141981046
+    second: spritesheet (1) 1_332
+  - first:
+      213: -2663194885498022740
+    second: spritesheet (1) 1_333
+  - first:
+      213: -2889896777983973590
+    second: spritesheet (1) 1_334
+  - first:
+      213: -8001183051452958137
+    second: spritesheet (1) 1_335
+  - first:
+      213: 2064437789596596751
+    second: spritesheet (1) 1_336
+  - first:
+      213: 3071636672349316836
+    second: spritesheet (1) 1_337
+  - first:
+      213: -1755741877829790137
+    second: spritesheet (1) 1_338
+  - first:
+      213: -1624478281873523631
+    second: spritesheet (1) 1_339
+  - first:
+      213: -8777506812894954372
+    second: spritesheet (1) 1_340
+  - first:
+      213: 8645456456947905168
+    second: spritesheet (1) 1_341
+  - first:
+      213: 8925357971480703102
+    second: spritesheet (1) 1_342
+  - first:
+      213: -6149866037777709182
+    second: spritesheet (1) 1_343
+  - first:
+      213: 8933132307358027378
+    second: spritesheet (1) 1_344
+  - first:
+      213: -4630300071306690002
+    second: spritesheet (1) 1_345
+  - first:
+      213: -1058469768365822203
+    second: spritesheet (1) 1_346
+  - first:
+      213: 7598273711191949691
+    second: spritesheet (1) 1_347
+  - first:
+      213: 4918718637582919988
+    second: spritesheet (1) 1_348
+  - first:
+      213: 2023403654307972695
+    second: spritesheet (1) 1_349
+  - first:
+      213: 8646459302900968206
+    second: spritesheet (1) 1_350
+  - first:
+      213: -3178785910383181436
+    second: spritesheet (1) 1_351
+  - first:
+      213: -3225154046302386702
+    second: spritesheet (1) 1_352
+  - first:
+      213: -6096467931950078107
+    second: spritesheet (1) 1_353
+  - first:
+      213: 5966902693322465479
+    second: spritesheet (1) 1_354
+  - first:
+      213: 6380929834736573095
+    second: spritesheet (1) 1_355
+  - first:
+      213: -1385606625294389734
+    second: spritesheet (1) 1_356
+  - first:
+      213: -3138009296817898156
+    second: spritesheet (1) 1_357
+  - first:
+      213: -3021065525374514240
+    second: spritesheet (1) 1_358
+  - first:
+      213: 7459804994389565373
+    second: spritesheet (1) 1_359
+  - first:
+      213: 6232904126175769330
+    second: spritesheet (1) 1_360
+  - first:
+      213: -1768736782430724210
+    second: spritesheet (1) 1_361
+  - first:
+      213: 8150999233169917737
+    second: spritesheet (1) 1_362
+  - first:
+      213: -8968284369900267505
+    second: spritesheet (1) 1_363
+  - first:
+      213: 6098000067267947974
+    second: spritesheet (1) 1_364
+  - first:
+      213: 8090306077648945216
+    second: spritesheet (1) 1_365
+  - first:
+      213: -6943454192008595124
+    second: spritesheet (1) 1_366
+  - first:
+      213: 8090422845122105189
+    second: spritesheet (1) 1_367
+  - first:
+      213: -1184420699380306658
+    second: spritesheet (1) 1_368
+  - first:
+      213: -1246083218701740281
+    second: spritesheet (1) 1_369
+  - first:
+      213: -3806690867326310966
+    second: spritesheet (1) 1_370
+  - first:
+      213: -7703553195240170516
+    second: spritesheet (1) 1_371
+  - first:
+      213: 1071568051565290950
+    second: spritesheet (1) 1_372
+  - first:
+      213: -5727661521308702820
+    second: spritesheet (1) 1_373
+  - first:
+      213: -2423612340108756420
+    second: spritesheet (1) 1_374
+  - first:
+      213: -5402565944233118662
+    second: spritesheet (1) 1_375
+  - first:
+      213: 6536027512903246107
+    second: spritesheet (1) 1_376
+  - first:
+      213: -3159542652707359623
+    second: spritesheet (1) 1_377
+  - first:
+      213: 3896902499621006373
+    second: spritesheet (1) 1_378
+  - first:
+      213: -8749679305393454162
+    second: spritesheet (1) 1_379
+  - first:
+      213: -7437498289836901798
+    second: spritesheet (1) 1_380
+  - first:
+      213: -6144184004672255352
+    second: spritesheet (1) 1_381
+  - first:
+      213: -6722148335828711133
+    second: spritesheet (1) 1_382
+  - first:
+      213: -886704727113629589
+    second: spritesheet (1) 1_383
+  - first:
+      213: 7425070678689699491
+    second: spritesheet (1) 1_384
+  - first:
+      213: 4986550820460540846
+    second: spritesheet (1) 1_385
+  - first:
+      213: -5875494118208439760
+    second: spritesheet (1) 1_386
+  - first:
+      213: 8311585046956947033
+    second: spritesheet (1) 1_387
+  - first:
+      213: 6258707235457028581
+    second: spritesheet (1) 1_388
+  - first:
+      213: -755697789719598059
+    second: spritesheet (1) 1_389
+  - first:
+      213: -6645290357380253398
+    second: spritesheet (1) 1_390
+  - first:
+      213: -8546778732116494247
+    second: spritesheet (1) 1_391
+  - first:
+      213: -1584625567741716713
+    second: spritesheet (1) 1_392
+  - first:
+      213: -3134321697066288309
+    second: spritesheet (1) 1_393
+  - first:
+      213: -2183605062451420696
+    second: spritesheet (1) 1_394
+  - first:
+      213: 4337265806070012830
+    second: spritesheet (1) 1_395
+  - first:
+      213: 4096567203087604373
+    second: spritesheet (1) 1_396
+  - first:
+      213: -2049447415209815915
+    second: spritesheet (1) 1_397
+  - first:
+      213: -6768098926311222206
+    second: spritesheet (1) 1_398
+  - first:
+      213: 7495985329349376559
+    second: spritesheet (1) 1_399
+  - first:
+      213: 9203717096038256435
+    second: spritesheet (1) 1_400
+  - first:
+      213: 5163546010868686538
+    second: spritesheet (1) 1_401
+  - first:
+      213: -808127668738349582
+    second: spritesheet (1) 1_402
+  - first:
+      213: -8227122879205073207
+    second: spritesheet (1) 1_403
+  - first:
+      213: 3611479587487921616
+    second: spritesheet (1) 1_404
+  - first:
+      213: 8771131111182958432
+    second: spritesheet (1) 1_405
+  - first:
+      213: 4764136765149554956
+    second: spritesheet (1) 1_406
+  - first:
+      213: -3435181771267668185
+    second: spritesheet (1) 1_407
+  - first:
+      213: -983448759320004252
+    second: spritesheet (1) 1_408
+  - first:
+      213: 7118101924675218831
+    second: spritesheet (1) 1_409
+  - first:
+      213: 836651418415843260
+    second: spritesheet (1) 1_410
+  - first:
+      213: 5707610436290614518
+    second: spritesheet (1) 1_411
+  - first:
+      213: 3941479491064939366
+    second: spritesheet (1) 1_412
+  - first:
+      213: 4370450460591102625
+    second: spritesheet (1) 1_413
+  - first:
+      213: -9084634886736248718
+    second: spritesheet (1) 1_414
+  - first:
+      213: -2571766466408803712
+    second: spritesheet (1) 1_415
+  - first:
+      213: -193252315002326645
+    second: spritesheet (1) 1_416
+  - first:
+      213: 8546425439806312147
+    second: spritesheet (1) 1_417
+  - first:
+      213: -1352006378276317983
+    second: spritesheet (1) 1_418
+  - first:
+      213: -7862324131668405945
+    second: spritesheet (1) 1_419
+  - first:
+      213: -477189992282861682
+    second: spritesheet (1) 1_420
+  - first:
+      213: 828351129140928590
+    second: spritesheet (1) 1_421
+  - first:
+      213: 5417919241396928779
+    second: spritesheet (1) 1_422
+  - first:
+      213: -4145885407694959290
+    second: spritesheet (1) 1_423
+  - first:
+      213: -2331009784373987808
+    second: spritesheet (1) 1_424
+  - first:
+      213: -8337216735914679502
+    second: spritesheet (1) 1_425
+  - first:
+      213: 8970235161176751961
+    second: spritesheet (1) 1_426
+  - first:
+      213: -5983357719452521026
+    second: spritesheet (1) 1_427
+  - first:
+      213: -5303090402145089174
+    second: spritesheet (1) 1_428
+  - first:
+      213: 914512785467652385
+    second: spritesheet (1) 1_429
+  - first:
+      213: -7986519431984367783
+    second: spritesheet (1) 1_430
+  - first:
+      213: -3769067583638361462
+    second: spritesheet (1) 1_431
+  - first:
+      213: 3650649503680321126
+    second: spritesheet (1) 1_432
+  - first:
+      213: 7419248027346812519
+    second: spritesheet (1) 1_433
+  - first:
+      213: 1156398546448736437
+    second: spritesheet (1) 1_434
+  - first:
+      213: 3242916401327727279
+    second: spritesheet (1) 1_435
+  - first:
+      213: 2524142963929584904
+    second: spritesheet (1) 1_436
+  - first:
+      213: -5323252459937895656
+    second: spritesheet (1) 1_437
+  - first:
+      213: 4958820693098153249
+    second: spritesheet (1) 1_438
+  - first:
+      213: -2070207806068768919
+    second: spritesheet (1) 1_439
+  - first:
+      213: -3231086064842932318
+    second: spritesheet (1) 1_440
+  - first:
+      213: -4348579729318260746
+    second: spritesheet (1) 1_441
+  - first:
+      213: 2806794530271256458
+    second: spritesheet (1) 1_442
+  - first:
+      213: -3931174403107291923
+    second: spritesheet (1) 1_443
+  - first:
+      213: 6198082656011945954
+    second: spritesheet (1) 1_444
+  - first:
+      213: -5490838811973591987
+    second: spritesheet (1) 1_445
+  - first:
+      213: -7739036895068979131
+    second: spritesheet (1) 1_446
+  - first:
+      213: -1273852557304958721
+    second: spritesheet (1) 1_447
+  - first:
+      213: 8847648061079036516
+    second: spritesheet (1) 1_448
+  - first:
+      213: -2553416121479311800
+    second: spritesheet (1) 1_449
+  - first:
+      213: 6818968993488020353
+    second: spritesheet (1) 1_450
+  - first:
+      213: 2994578675123115776
+    second: spritesheet (1) 1_451
+  - first:
+      213: -8315519773909140198
+    second: spritesheet (1) 1_452
+  - first:
+      213: 8699821318636841322
+    second: spritesheet (1) 1_453
+  - first:
+      213: -6343477647706267621
+    second: spritesheet (1) 1_454
+  - first:
+      213: 7379749113539280380
+    second: spritesheet (1) 1_455
+  - first:
+      213: 6825076528214648460
+    second: spritesheet (1) 1_456
+  - first:
+      213: 7666750711528537339
+    second: spritesheet (1) 1_457
+  - first:
+      213: 1904321648202980379
+    second: spritesheet (1) 1_458
+  - first:
+      213: -5265249874243392051
+    second: spritesheet (1) 1_459
+  - first:
+      213: 4010692863244057251
+    second: spritesheet (1) 1_460
+  - first:
+      213: -1538737185257654837
+    second: spritesheet (1) 1_461
+  - first:
+      213: -330668391472731373
+    second: spritesheet (1) 1_462
+  - first:
+      213: -4358781719453883221
+    second: spritesheet (1) 1_463
+  - first:
+      213: -6209741698558168107
+    second: spritesheet (1) 1_464
+  - first:
+      213: 4173026357939058988
+    second: spritesheet (1) 1_465
+  - first:
+      213: -7195305742703267942
+    second: spritesheet (1) 1_466
+  - first:
+      213: 3919009484144610701
+    second: spritesheet (1) 1_467
+  - first:
+      213: 7236844842235982880
+    second: spritesheet (1) 1_468
+  - first:
+      213: -8502381842185099847
+    second: spritesheet (1) 1_469
+  - first:
+      213: 5881722484136220366
+    second: spritesheet (1) 1_470
+  - first:
+      213: -8975711628315612895
+    second: spritesheet (1) 1_471
+  - first:
+      213: 6730610061769342442
+    second: spritesheet (1) 1_472
+  - first:
+      213: 204659315192694395
+    second: spritesheet (1) 1_473
+  - first:
+      213: -2943431798760159904
+    second: spritesheet (1) 1_474
+  - first:
+      213: -5266444477662071623
+    second: spritesheet (1) 1_475
+  - first:
+      213: -7384960726720183629
+    second: spritesheet (1) 1_476
+  - first:
+      213: -682146154745195489
+    second: spritesheet (1) 1_477
+  - first:
+      213: -1232705936540077530
+    second: spritesheet (1) 1_478
+  - first:
+      213: 1660560580275674684
+    second: spritesheet (1) 1_479
+  - first:
+      213: -1020297425670763485
+    second: spritesheet (1) 1_480
+  - first:
+      213: -5792822852083113592
+    second: spritesheet (1) 1_481
+  - first:
+      213: 8267078710097686738
+    second: spritesheet (1) 1_482
+  - first:
+      213: 5553930550732021797
+    second: spritesheet (1) 1_483
+  - first:
+      213: 8889901349729108619
+    second: spritesheet (1) 1_484
+  - first:
+      213: 1771671490272138141
+    second: spritesheet (1) 1_485
+  - first:
+      213: 1722566809698400181
+    second: spritesheet (1) 1_486
+  - first:
+      213: 2298514394799415400
+    second: spritesheet (1) 1_487
+  - first:
+      213: 5921987007732853829
+    second: spritesheet (1) 1_488
+  - first:
+      213: -1942506568376713869
+    second: spritesheet (1) 1_489
+  - first:
+      213: -4799760938895323290
+    second: spritesheet (1) 1_490
+  - first:
+      213: -5739717285419145699
+    second: spritesheet (1) 1_491
+  - first:
+      213: -1894845971802439576
+    second: spritesheet (1) 1_492
+  - first:
+      213: -5727930483602912426
+    second: spritesheet (1) 1_493
+  - first:
+      213: -1839782978933831910
+    second: spritesheet (1) 1_494
+  - first:
+      213: -5660200439731611156
+    second: spritesheet (1) 1_495
+  - first:
+      213: -7235843467045975079
+    second: spritesheet (1) 1_496
+  - first:
+      213: -3766442973676441820
+    second: spritesheet (1) 1_497
+  - first:
+      213: -2793900232020558295
+    second: spritesheet (1) 1_498
+  - first:
+      213: -9196892981355122847
+    second: spritesheet (1) 1_499
+  - first:
+      213: 8791914070577082542
+    second: spritesheet (1) 1_500
+  - first:
+      213: 6967115348284752745
+    second: spritesheet (1) 1_501
+  - first:
+      213: 4791736455563309462
+    second: spritesheet (1) 1_502
+  - first:
+      213: 7059064722446725614
+    second: spritesheet (1) 1_503
+  - first:
+      213: 4300538643935034107
+    second: spritesheet (1) 1_504
+  - first:
+      213: -1671478729766030336
+    second: spritesheet (1) 1_505
+  - first:
+      213: -3833945415061302726
+    second: spritesheet (1) 1_506
+  - first:
+      213: 7504469974580548286
+    second: spritesheet (1) 1_507
+  - first:
+      213: -923764547573641747
+    second: spritesheet (1) 1_508
+  - first:
+      213: 1779969395313419422
+    second: spritesheet (1) 1_509
+  - first:
+      213: 8772779566312486999
+    second: spritesheet (1) 1_510
+  - first:
+      213: 136569557855097789
+    second: spritesheet (1) 1_511
+  - first:
+      213: -5942749264201282740
+    second: spritesheet (1) 1_512
+  - first:
+      213: -5032377302684654705
+    second: spritesheet (1) 1_513
+  - first:
+      213: 4521477275561515649
+    second: spritesheet (1) 1_514
+  - first:
+      213: 3000009308270858598
+    second: spritesheet (1) 1_515
+  - first:
+      213: 1453609759845617007
+    second: spritesheet (1) 1_516
+  - first:
+      213: 5376861656769598465
+    second: spritesheet (1) 1_517
+  - first:
+      213: 7565303416898916052
+    second: spritesheet (1) 1_518
+  - first:
+      213: 8938958661150582802
+    second: spritesheet (1) 1_519
+  - first:
+      213: 5577739652088224905
+    second: spritesheet (1) 1_520
+  - first:
+      213: 5982324841220394061
+    second: spritesheet (1) 1_521
+  - first:
+      213: 7886188075819560555
+    second: spritesheet (1) 1_522
+  - first:
+      213: -8507466867701813065
+    second: spritesheet (1) 1_523
+  - first:
+      213: 8651838549488323018
+    second: spritesheet (1) 1_524
+  - first:
+      213: -3728793058280359599
+    second: spritesheet (1) 1_525
+  - first:
+      213: 4117286047685758065
+    second: spritesheet (1) 1_526
+  - first:
+      213: 7111345784237442981
+    second: spritesheet (1) 1_527
+  - first:
+      213: 7313844483764858878
+    second: spritesheet (1) 1_528
+  - first:
+      213: 1381275879331093920
+    second: spritesheet (1) 1_529
+  - first:
+      213: -6620192256698552317
+    second: spritesheet (1) 1_530
+  - first:
+      213: -8020679821352643592
+    second: spritesheet (1) 1_531
+  - first:
+      213: -8042690106678440163
+    second: spritesheet (1) 1_532
+  - first:
+      213: 933995695140863732
+    second: spritesheet (1) 1_533
+  - first:
+      213: -8448627440947269295
+    second: spritesheet (1) 1_534
+  - first:
+      213: 4731430402532668895
+    second: spritesheet (1) 1_535
+  - first:
+      213: -7974704422748093374
+    second: spritesheet (1) 1_536
+  - first:
+      213: 8589862837888249452
+    second: spritesheet (1) 1_537
+  - first:
+      213: 5255011870654901146
+    second: spritesheet (1) 1_538
+  - first:
+      213: 8037194621644767923
+    second: spritesheet (1) 1_539
+  - first:
+      213: 5652237811705472534
+    second: spritesheet (1) 1_540
+  - first:
+      213: 5643876644357982485
+    second: spritesheet (1) 1_541
+  - first:
+      213: 2059580839057408214
+    second: spritesheet (1) 1_542
+  - first:
+      213: -7252316230056178039
+    second: spritesheet (1) 1_543
+  - first:
+      213: 2608179835076313252
+    second: spritesheet (1) 1_544
+  - first:
+      213: 2909673642345940891
+    second: spritesheet (1) 1_545
+  - first:
+      213: 8544034609402212551
+    second: spritesheet (1) 1_546
+  - first:
+      213: -7269035113049155253
+    second: spritesheet (1) 1_547
+  - first:
+      213: -3412176810890324571
+    second: spritesheet (1) 1_548
+  - first:
+      213: 3978768416245085359
+    second: spritesheet (1) 1_549
+  - first:
+      213: 7973132481170003212
+    second: spritesheet (1) 1_550
+  - first:
+      213: -3984530972645557520
+    second: spritesheet (1) 1_551
+  - first:
+      213: -9056989505638161535
+    second: spritesheet (1) 1_552
+  - first:
+      213: 4843813731843248697
+    second: spritesheet (1) 1_553
+  - first:
+      213: 3035217186294624243
+    second: spritesheet (1) 1_554
+  - first:
+      213: 894476031993326537
+    second: spritesheet (1) 1_555
+  - first:
+      213: 5478680493953631531
+    second: spritesheet (1) 1_556
+  - first:
+      213: -2526708822462302685
+    second: spritesheet (1) 1_557
+  - first:
+      213: 6410279877802702010
+    second: spritesheet (1) 1_558
+  - first:
+      213: 3578114934145386206
+    second: spritesheet (1) 1_559
+  - first:
+      213: -8700582107269065114
+    second: spritesheet (1) 1_560
+  - first:
+      213: 4976712241250554065
+    second: spritesheet (1) 1_561
+  - first:
+      213: 7006839062373365952
+    second: spritesheet (1) 1_562
+  - first:
+      213: 32252843254170753
+    second: spritesheet (1) 1_563
+  - first:
+      213: 3257317859832980653
+    second: spritesheet (1) 1_564
+  - first:
+      213: -3919281250461304035
+    second: spritesheet (1) 1_565
+  - first:
+      213: 1855912162664825142
+    second: spritesheet (1) 1_566
+  - first:
+      213: -54632308606294168
+    second: spritesheet (1) 1_567
+  - first:
+      213: -5437293286677418184
+    second: spritesheet (1) 1_568
+  - first:
+      213: -1794099813760700270
+    second: spritesheet (1) 1_569
+  - first:
+      213: -8895738512085306943
+    second: spritesheet (1) 1_570
+  - first:
+      213: -7234757332798212524
+    second: spritesheet (1) 1_571
+  - first:
+      213: -4227137172136996162
+    second: spritesheet (1) 1_572
+  - first:
+      213: -4135414002199885956
+    second: spritesheet (1) 1_573
+  - first:
+      213: 1347352459669901726
+    second: spritesheet (1) 1_574
+  - first:
+      213: -6677313289506845540
+    second: spritesheet (1) 1_575
+  - first:
+      213: -960865898013552708
+    second: spritesheet (1) 1_576
+  - first:
+      213: 3631083426264973163
+    second: spritesheet (1) 1_577
+  - first:
+      213: -7862465253501537747
+    second: spritesheet (1) 1_578
+  - first:
+      213: -7656139974748798569
+    second: spritesheet (1) 1_579
+  - first:
+      213: -8227119411822354972
+    second: spritesheet (1) 1_580
+  - first:
+      213: 1415077006630023517
+    second: spritesheet (1) 1_581
+  - first:
+      213: -5156482177030667486
+    second: spritesheet (1) 1_582
+  - first:
+      213: -2743926648412824538
+    second: spritesheet (1) 1_583
+  - first:
+      213: -6412524648910864140
+    second: spritesheet (1) 1_584
+  - first:
+      213: 597164126985323701
+    second: spritesheet (1) 1_585
+  - first:
+      213: -5350286937405994734
+    second: spritesheet (1) 1_586
+  - first:
+      213: 2795909107651473921
+    second: spritesheet (1) 1_587
+  - first:
+      213: 8817542010192189323
+    second: spritesheet (1) 1_588
+  - first:
+      213: 7413329335930961871
+    second: spritesheet (1) 1_589
+  - first:
+      213: 3074206586179889719
+    second: spritesheet (1) 1_590
+  - first:
+      213: 1291148609902192883
+    second: spritesheet (1) 1_591
+  - first:
+      213: -130789302150564483
+    second: spritesheet (1) 1_592
+  - first:
+      213: 6087547414427473112
+    second: spritesheet (1) 1_593
+  - first:
+      213: -3957909660980746527
+    second: spritesheet (1) 1_594
+  - first:
+      213: -7210205328241746371
+    second: spritesheet (1) 1_595
+  - first:
+      213: -4532778142499563630
+    second: spritesheet (1) 1_596
+  - first:
+      213: -2926032360035325507
+    second: spritesheet (1) 1_597
+  - first:
+      213: -2571348906455000138
+    second: spritesheet (1) 1_598
+  - first:
+      213: -3654764409882709518
+    second: spritesheet (1) 1_599
+  - first:
+      213: -3915135846552704295
+    second: spritesheet (1) 1_600
+  - first:
+      213: -2009792135409297216
+    second: spritesheet (1) 1_601
+  - first:
+      213: -794096992551407524
+    second: spritesheet (1) 1_602
+  - first:
+      213: 7794663402509057532
+    second: spritesheet (1) 1_603
+  - first:
+      213: -3610075443141926968
+    second: spritesheet (1) 1_604
+  - first:
+      213: -1658629411405877353
+    second: spritesheet (1) 1_605
+  - first:
+      213: 7556053222320710737
+    second: spritesheet (1) 1_606
+  - first:
+      213: -3079334812596106048
+    second: spritesheet (1) 1_607
+  - first:
+      213: -8534319987143142312
+    second: spritesheet (1) 1_608
+  - first:
+      213: 4043207641134416423
+    second: spritesheet (1) 1_609
+  - first:
+      213: -3668212955744708113
+    second: spritesheet (1) 1_610
+  - first:
+      213: -3791220011273521723
+    second: spritesheet (1) 1_611
+  - first:
+      213: -7540933901897139858
+    second: spritesheet (1) 1_612
+  - first:
+      213: 4816558535748261002
+    second: spritesheet (1) 1_613
+  - first:
+      213: -1568559789661457835
+    second: spritesheet (1) 1_614
+  - first:
+      213: 8366588316642873005
+    second: spritesheet (1) 1_615
+  - first:
+      213: -2773552668048966062
+    second: spritesheet (1) 1_616
+  - first:
+      213: 1643908270848530135
+    second: spritesheet (1) 1_617
+  - first:
+      213: -723421957501227276
+    second: spritesheet (1) 1_618
+  - first:
+      213: 4427267261452130485
+    second: spritesheet (1) 1_619
+  - first:
+      213: 3578462345992734267
+    second: spritesheet (1) 1_620
+  - first:
+      213: 3385353532198541575
+    second: spritesheet (1) 1_621
+  - first:
+      213: 7754675411381036703
+    second: spritesheet (1) 1_622
+  - first:
+      213: -1636131756788495265
+    second: spritesheet (1) 1_623
+  - first:
+      213: 2323854749309599588
+    second: spritesheet (1) 1_624
+  - first:
+      213: 6671150486888018187
+    second: spritesheet (1) 1_625
+  - first:
+      213: -4733874648546020600
+    second: spritesheet (1) 1_626
+  - first:
+      213: 3165502516706919238
+    second: spritesheet (1) 1_627
+  - first:
+      213: 3212602416292220183
+    second: spritesheet (1) 1_628
+  - first:
+      213: 2695558943026798947
+    second: spritesheet (1) 1_629
+  - first:
+      213: 3691236102224639808
+    second: spritesheet (1) 1_630
+  - first:
+      213: -7874696683753838154
+    second: spritesheet (1) 1_631
+  - first:
+      213: -7681873558110521916
+    second: spritesheet (1) 1_632
+  - first:
+      213: -7491766126494650853
+    second: spritesheet (1) 1_633
+  - first:
+      213: -7815927860231652282
+    second: spritesheet (1) 1_634
+  - first:
+      213: 2215836081105251129
+    second: spritesheet (1) 1_635
+  - first:
+      213: -5187590449823155187
+    second: spritesheet (1) 1_636
+  - first:
+      213: 1121379374789017440
+    second: spritesheet (1) 1_637
+  - first:
+      213: -68201252820630376
+    second: spritesheet (1) 1_638
+  - first:
+      213: 6946742557749312756
+    second: spritesheet (1) 1_639
+  - first:
+      213: 6758206665460273434
+    second: spritesheet (1) 1_640
+  - first:
+      213: -6284969374563038235
+    second: spritesheet (1) 1_641
+  - first:
+      213: -1144482673005959164
+    second: spritesheet (1) 1_642
+  - first:
+      213: 4551228288931331604
+    second: spritesheet (1) 1_643
+  - first:
+      213: 78385101128936228
+    second: spritesheet (1) 1_644
+  - first:
+      213: 2597936445899888446
+    second: spritesheet (1) 1_645
+  - first:
+      213: 4591794908272279994
+    second: spritesheet (1) 1_646
+  - first:
+      213: -2056956605419746888
+    second: spritesheet (1) 1_647
+  - first:
+      213: 5940713133944802802
+    second: spritesheet (1) 1_648
+  - first:
+      213: 8321444256609935491
+    second: spritesheet (1) 1_649
+  - first:
+      213: -8800392159107962471
+    second: spritesheet (1) 1_650
+  - first:
+      213: 2837747399509766883
+    second: spritesheet (1) 1_651
+  - first:
+      213: -6363601859280763223
+    second: spritesheet (1) 1_652
+  - first:
+      213: 6266453071706486029
+    second: spritesheet (1) 1_653
+  - first:
+      213: 1283018742213536124
+    second: spritesheet (1) 1_654
+  - first:
+      213: 5824859233173650814
+    second: spritesheet (1) 1_655
+  - first:
+      213: 5798410752575357682
+    second: spritesheet (1) 1_656
+  - first:
+      213: -5812816644236472730
+    second: spritesheet (1) 1_657
+  - first:
+      213: -4568791934598753137
+    second: spritesheet (1) 1_658
+  - first:
+      213: 8296351857587342613
+    second: spritesheet (1) 1_659
+  - first:
+      213: 8820061926877321983
+    second: spritesheet (1) 1_660
+  - first:
+      213: -6929861489763918457
+    second: spritesheet (1) 1_661
+  - first:
+      213: -1307873723883759794
+    second: spritesheet (1) 1_662
+  - first:
+      213: -6552994173411862804
+    second: spritesheet (1) 1_663
+  - first:
+      213: 5152612829160857907
+    second: spritesheet (1) 1_664
+  - first:
+      213: 3000041968438405830
+    second: spritesheet (1) 1_665
+  - first:
+      213: 8785840031177288028
+    second: spritesheet (1) 1_666
+  - first:
+      213: 922749384531431621
+    second: spritesheet (1) 1_667
+  - first:
+      213: -2449900411471558010
+    second: spritesheet (1) 1_668
+  - first:
+      213: 3361718915407185489
+    second: spritesheet (1) 1_669
+  - first:
+      213: -4736508795855167762
+    second: spritesheet (1) 1_670
+  - first:
+      213: -4032917818601842325
+    second: spritesheet (1) 1_671
+  - first:
+      213: -3769398079351517122
+    second: spritesheet (1) 1_672
+  - first:
+      213: 5764978148969278519
+    second: spritesheet (1) 1_673
+  - first:
+      213: -4533118761187321642
+    second: spritesheet (1) 1_674
+  - first:
+      213: -630057570984187452
+    second: spritesheet (1) 1_675
+  - first:
+      213: 1643781129889355402
+    second: spritesheet (1) 1_676
+  - first:
+      213: 7078655216288355802
+    second: spritesheet (1) 1_677
+  - first:
+      213: -7894336075619477250
+    second: spritesheet (1) 1_678
+  - first:
+      213: -5859775948363805283
+    second: spritesheet (1) 1_679
+  - first:
+      213: 6690778513193918626
+    second: spritesheet (1) 1_680
+  - first:
+      213: 6930885038416757092
+    second: spritesheet (1) 1_681
+  - first:
+      213: 192457122488722100
+    second: spritesheet (1) 1_682
+  - first:
+      213: -6982829488661919305
+    second: spritesheet (1) 1_683
+  - first:
+      213: -4776488815603034560
+    second: spritesheet (1) 1_684
+  - first:
+      213: -4814620294677172491
+    second: spritesheet (1) 1_685
+  - first:
+      213: 9094268823833587694
+    second: spritesheet (1) 1_686
+  - first:
+      213: -3968870688201395907
+    second: spritesheet (1) 1_687
+  - first:
+      213: -6485414849635300932
+    second: spritesheet (1) 1_688
+  - first:
+      213: 6835743682252353965
+    second: spritesheet (1) 1_689
+  - first:
+      213: 3213804133302664726
+    second: spritesheet (1) 1_690
+  - first:
+      213: 4779633559500840996
+    second: spritesheet (1) 1_691
+  - first:
+      213: -8676254631845481770
+    second: spritesheet (1) 1_692
+  - first:
+      213: 7535965322343161038
+    second: spritesheet (1) 1_693
+  - first:
+      213: 632602726700294250
+    second: spritesheet (1) 1_694
+  - first:
+      213: -486140084157739457
+    second: spritesheet (1) 1_695
+  - first:
+      213: -3664299331528647449
+    second: spritesheet (1) 1_696
+  - first:
+      213: 7354696184520337993
+    second: spritesheet (1) 1_697
+  - first:
+      213: -1610004919479427162
+    second: spritesheet (1) 1_698
+  - first:
+      213: -8416022173224988413
+    second: spritesheet (1) 1_699
+  - first:
+      213: 1786451895491194733
+    second: spritesheet (1) 1_700
+  - first:
+      213: -2261887318756649378
+    second: spritesheet (1) 1_701
+  - first:
+      213: -8576802663440408172
+    second: spritesheet (1) 1_702
+  - first:
+      213: 2008184013669023693
+    second: spritesheet (1) 1_703
+  - first:
+      213: 3565263567891266348
+    second: spritesheet (1) 1_704
+  - first:
+      213: 1192867086757841452
+    second: spritesheet (1) 1_705
+  - first:
+      213: -4835045999972983783
+    second: spritesheet (1) 1_706
+  - first:
+      213: 4469268079615020477
+    second: spritesheet (1) 1_707
+  - first:
+      213: -5790547124749510588
+    second: spritesheet (1) 1_708
+  - first:
+      213: -7511286066951960752
+    second: spritesheet (1) 1_709
+  - first:
+      213: 5385130577914833566
+    second: spritesheet (1) 1_710
+  - first:
+      213: -2275462523619528763
+    second: spritesheet (1) 1_711
+  - first:
+      213: -2044568978577579393
+    second: spritesheet (1) 1_712
+  - first:
+      213: 3686516644121240750
+    second: spritesheet (1) 1_713
+  - first:
+      213: 1687756779454537974
+    second: spritesheet (1) 1_714
+  - first:
+      213: 5681685684314413792
+    second: spritesheet (1) 1_715
+  - first:
+      213: -7310666214119610799
+    second: spritesheet (1) 1_716
+  - first:
+      213: 5314768466968920518
+    second: spritesheet (1) 1_717
+  - first:
+      213: -7750701961506379966
+    second: spritesheet (1) 1_718
+  - first:
+      213: 8255162569468355895
+    second: spritesheet (1) 1_719
+  - first:
+      213: 3480061240628339638
+    second: spritesheet (1) 1_720
+  - first:
+      213: 6422319421779348770
+    second: spritesheet (1) 1_721
+  - first:
+      213: -5142502141352956832
+    second: spritesheet (1) 1_722
+  - first:
+      213: -3615532439637601111
+    second: spritesheet (1) 1_723
+  - first:
+      213: 9045453712271573801
+    second: spritesheet (1) 1_724
+  - first:
+      213: 3598739371399086380
+    second: spritesheet (1) 1_725
+  - first:
+      213: 2635258145620419163
+    second: spritesheet (1) 1_726
+  - first:
+      213: -6300179881036897497
+    second: spritesheet (1) 1_727
+  - first:
+      213: 582299503570443053
+    second: spritesheet (1) 1_728
+  - first:
+      213: -2154853696982783016
+    second: spritesheet (1) 1_729
+  - first:
+      213: 5227522080756956739
+    second: spritesheet (1) 1_730
+  - first:
+      213: 5462420667148857822
+    second: spritesheet (1) 1_731
+  - first:
+      213: 2394481266433032324
+    second: spritesheet (1) 1_732
+  - first:
+      213: 5389016040877411306
+    second: spritesheet (1) 1_733
+  - first:
+      213: -5751211363895535323
+    second: spritesheet (1) 1_734
+  - first:
+      213: -9175892208967178298
+    second: spritesheet (1) 1_735
+  - first:
+      213: 4319476185572127553
+    second: spritesheet (1) 1_736
+  - first:
+      213: -8041175582359548368
+    second: spritesheet (1) 1_737
+  - first:
+      213: -8992138431486684065
+    second: spritesheet (1) 1_738
+  - first:
+      213: -7024123592935071782
+    second: spritesheet (1) 1_739
+  - first:
+      213: -2101113223046167925
+    second: spritesheet (1) 1_740
+  - first:
+      213: -3795719172812429509
+    second: spritesheet (1) 1_741
+  - first:
+      213: -5967307679241560922
+    second: spritesheet (1) 1_742
+  - first:
+      213: 897636997440649050
+    second: spritesheet (1) 1_743
+  - first:
+      213: -7771889062267404086
+    second: spritesheet (1) 1_744
+  - first:
+      213: -4866470764787680451
+    second: spritesheet (1) 1_745
+  - first:
+      213: 5593038604955814440
+    second: spritesheet (1) 1_746
+  - first:
+      213: 2667086220756087646
+    second: spritesheet (1) 1_747
+  - first:
+      213: 2825604720630140884
+    second: spritesheet (1) 1_748
+  - first:
+      213: 5568833394006821244
+    second: spritesheet (1) 1_749
+  - first:
+      213: -4597295541117189392
+    second: spritesheet (1) 1_750
+  - first:
+      213: -8854756289579588485
+    second: spritesheet (1) 1_751
+  - first:
+      213: 2449994171769105112
+    second: spritesheet (1) 1_752
+  - first:
+      213: 686280245596338355
+    second: spritesheet (1) 1_753
+  - first:
+      213: -2542936622626127269
+    second: spritesheet (1) 1_754
+  - first:
+      213: -4046815689539182887
+    second: spritesheet (1) 1_755
+  - first:
+      213: -1484659731315282029
+    second: spritesheet (1) 1_756
+  - first:
+      213: -8299531020455137596
+    second: spritesheet (1) 1_757
+  - first:
+      213: 4521864936443393662
+    second: spritesheet (1) 1_758
+  - first:
+      213: 8159574128438944737
+    second: spritesheet (1) 1_759
+  - first:
+      213: 2058172200834186736
+    second: spritesheet (1) 1_760
+  - first:
+      213: -926980597085938691
+    second: spritesheet (1) 1_761
+  - first:
+      213: -1220131785379471893
+    second: spritesheet (1) 1_762
+  - first:
+      213: -8239467287117149305
+    second: spritesheet (1) 1_763
+  - first:
+      213: 7623599489422940290
+    second: spritesheet (1) 1_764
+  - first:
+      213: -2276628844212235456
+    second: spritesheet (1) 1_765
+  - first:
+      213: -4362153580204865478
+    second: spritesheet (1) 1_766
+  - first:
+      213: -1477173591854320531
+    second: spritesheet (1) 1_767
+  - first:
+      213: 7828473517154739648
+    second: spritesheet (1) 1_768
+  - first:
+      213: -3166958188828033147
+    second: spritesheet (1) 1_769
+  - first:
+      213: 2177791751918527184
+    second: spritesheet (1) 1_770
+  - first:
+      213: -5976938106440620874
+    second: spritesheet (1) 1_771
+  - first:
+      213: 2348693701907588871
+    second: spritesheet (1) 1_772
+  - first:
+      213: 2476980704743807123
+    second: spritesheet (1) 1_773
+  - first:
+      213: -9083339627886888195
+    second: spritesheet (1) 1_774
+  - first:
+      213: -5230328949594049035
+    second: spritesheet (1) 1_775
+  - first:
+      213: 2589214754730032064
+    second: spritesheet (1) 1_776
+  - first:
+      213: -3519969109824949429
+    second: spritesheet (1) 1_777
+  - first:
+      213: -7396889838429398729
+    second: spritesheet (1) 1_778
+  - first:
+      213: 6288278442553036717
+    second: spritesheet (1) 1_779
+  - first:
+      213: 8969249969700794597
+    second: spritesheet (1) 1_780
+  - first:
+      213: 403375707694635794
+    second: spritesheet (1) 1_781
+  - first:
+      213: -6798770526532744938
+    second: spritesheet (1) 1_782
+  - first:
+      213: -587806599506405744
+    second: spritesheet (1) 1_783
+  - first:
+      213: 4249956562766737802
+    second: spritesheet (1) 1_784
+  - first:
+      213: 7985498830149834160
+    second: spritesheet (1) 1_785
+  - first:
+      213: -5696428497475072733
+    second: spritesheet (1) 1_786
+  - first:
+      213: 6616674966221864472
+    second: spritesheet (1) 1_787
+  - first:
+      213: -5976492700409824068
+    second: spritesheet (1) 1_788
+  - first:
+      213: 3203208695295762971
+    second: spritesheet (1) 1_789
+  - first:
+      213: -2639477179810919518
+    second: spritesheet (1) 1_790
+  - first:
+      213: 2218014862517082132
+    second: spritesheet (1) 1_791
+  - first:
+      213: 8216323238108836306
+    second: spritesheet (1) 1_792
+  - first:
+      213: -4374064816985349225
+    second: spritesheet (1) 1_793
+  - first:
+      213: 4131718952794117757
+    second: spritesheet (1) 1_794
+  - first:
+      213: 2060920733818523851
+    second: spritesheet (1) 1_795
+  - first:
+      213: 3007592357469718877
+    second: spritesheet (1) 1_796
+  - first:
+      213: -7641973689977632305
+    second: spritesheet (1) 1_797
+  - first:
+      213: -69451403071543956
+    second: spritesheet (1) 1_798
+  - first:
+      213: -4099588124326761398
+    second: spritesheet (1) 1_799
+  - first:
+      213: -6796092759905302165
+    second: spritesheet (1) 1_800
+  - first:
+      213: 3043937559839920092
+    second: spritesheet (1) 1_801
+  - first:
+      213: 3715511106483910221
+    second: spritesheet (1) 1_802
+  - first:
+      213: 3570747018144016848
+    second: spritesheet (1) 1_803
+  - first:
+      213: 9099079619936395724
+    second: spritesheet (1) 1_804
+  - first:
+      213: -8383009327850670568
+    second: spritesheet (1) 1_805
+  - first:
+      213: 958598928653183180
+    second: spritesheet (1) 1_806
+  - first:
+      213: 843049627051691222
+    second: spritesheet (1) 1_807
+  - first:
+      213: 847639341819313908
+    second: spritesheet (1) 1_808
+  - first:
+      213: -1888071226285890619
+    second: spritesheet (1) 1_809
+  - first:
+      213: -3812620723113977639
+    second: spritesheet (1) 1_810
+  - first:
+      213: -4606947200931127413
+    second: spritesheet (1) 1_811
+  - first:
+      213: 2023648900120479481
+    second: spritesheet (1) 1_812
+  - first:
+      213: 7181156375189281916
+    second: spritesheet (1) 1_813
+  - first:
+      213: 5844952688695838581
+    second: spritesheet (1) 1_814
+  - first:
+      213: -1465286838070211271
+    second: spritesheet (1) 1_815
+  - first:
+      213: 3392102084212443896
+    second: spritesheet (1) 1_816
+  - first:
+      213: -956831817028316955
+    second: spritesheet (1) 1_817
+  - first:
+      213: -1871442965209089137
+    second: spritesheet (1) 1_818
+  - first:
+      213: 5810452508104003689
+    second: spritesheet (1) 1_819
+  - first:
+      213: 2424632623131642311
+    second: spritesheet (1) 1_820
+  - first:
+      213: 5491107000430315437
+    second: spritesheet (1) 1_821
+  - first:
+      213: 8548191982240816604
+    second: spritesheet (1) 1_822
+  - first:
+      213: -443181954760559701
+    second: spritesheet (1) 1_823
+  - first:
+      213: 3574918555066626592
+    second: spritesheet (1) 1_824
+  - first:
+      213: 8347767152922242057
+    second: spritesheet (1) 1_825
+  - first:
+      213: 8643490686337397050
+    second: spritesheet (1) 1_826
+  - first:
+      213: -2832978548052402898
+    second: spritesheet (1) 1_827
+  - first:
+      213: 4517696546496196271
+    second: spritesheet (1) 1_828
+  - first:
+      213: 8246670986503491062
+    second: spritesheet (1) 1_829
+  - first:
+      213: 2177122369709148577
+    second: spritesheet (1) 1_830
+  - first:
+      213: -712320779852393308
+    second: spritesheet (1) 1_831
+  - first:
+      213: 4710055193456690093
+    second: spritesheet (1) 1_832
+  - first:
+      213: -9048754273438883156
+    second: spritesheet (1) 1_833
+  - first:
+      213: -2989197446067007855
+    second: spritesheet (1) 1_834
+  - first:
+      213: -8244290670257584561
+    second: spritesheet (1) 1_835
+  - first:
+      213: 8457564185447781632
+    second: spritesheet (1) 1_836
+  - first:
+      213: -8883196593513298232
+    second: spritesheet (1) 1_837
+  - first:
+      213: -551750430824935681
+    second: spritesheet (1) 1_838
+  - first:
+      213: -569959384536620149
+    second: spritesheet (1) 1_839
+  - first:
+      213: -3161498936391124356
+    second: spritesheet (1) 1_840
+  - first:
+      213: -6027811502959318587
+    second: spritesheet (1) 1_841
+  - first:
+      213: -450370110520606330
+    second: spritesheet (1) 1_842
+  - first:
+      213: -4469199203625966606
+    second: spritesheet (1) 1_843
+  - first:
+      213: -1985830419959554119
+    second: spritesheet (1) 1_844
+  - first:
+      213: -562095024031573847
+    second: spritesheet (1) 1_845
+  - first:
+      213: 6575159097088436154
+    second: spritesheet (1) 1_846
+  - first:
+      213: 3655858035401307109
+    second: spritesheet (1) 1_847
+  - first:
+      213: 7147723078428044621
+    second: spritesheet (1) 1_848
+  - first:
+      213: -7485883625491131106
+    second: spritesheet (1) 1_849
+  - first:
+      213: -5224490416025254490
+    second: spritesheet (1) 1_850
+  - first:
+      213: 1381312878619506247
+    second: spritesheet (1) 1_851
+  - first:
+      213: -3578080930502316220
+    second: spritesheet (1) 1_852
+  - first:
+      213: -2339296626152352315
+    second: spritesheet (1) 1_853
+  - first:
+      213: -5722757320411970327
+    second: spritesheet (1) 1_854
+  - first:
+      213: -2990289350233764624
+    second: spritesheet (1) 1_855
+  - first:
+      213: 5851821920051521732
+    second: spritesheet (1) 1_856
+  - first:
+      213: 63773131810422756
+    second: spritesheet (1) 1_857
+  - first:
+      213: 3709370209600418840
+    second: spritesheet (1) 1_858
+  - first:
+      213: -5895623992599587869
+    second: spritesheet (1) 1_859
+  - first:
+      213: 2118497902633531939
+    second: spritesheet (1) 1_860
+  - first:
+      213: 8373250043372864932
+    second: spritesheet (1) 1_861
+  - first:
+      213: 8075627717939233556
+    second: spritesheet (1) 1_862
+  - first:
+      213: 7645903814862668612
+    second: spritesheet (1) 1_863
+  - first:
+      213: -3074921314740476770
+    second: spritesheet (1) 1_864
+  - first:
+      213: -4572621827590390815
+    second: spritesheet (1) 1_865
+  - first:
+      213: -3471421539750480141
+    second: spritesheet (1) 1_866
+  - first:
+      213: -54979081837481080
+    second: spritesheet (1) 1_867
+  - first:
+      213: 6802457692175622406
+    second: spritesheet (1) 1_868
+  - first:
+      213: 1246369730216210286
+    second: spritesheet (1) 1_869
+  - first:
+      213: -2071446351975591861
+    second: spritesheet (1) 1_870
+  - first:
+      213: 2047861099655156077
+    second: spritesheet (1) 1_871
+  - first:
+      213: -1269144950203691215
+    second: spritesheet (1) 1_872
+  - first:
+      213: -908820694817582871
+    second: spritesheet (1) 1_873
+  - first:
+      213: -2662591031870930673
+    second: spritesheet (1) 1_874
+  - first:
+      213: 1473354100695666045
+    second: spritesheet (1) 1_875
+  - first:
+      213: -1010597654687728884
+    second: spritesheet (1) 1_876
+  - first:
+      213: 5444816634562981199
+    second: spritesheet (1) 1_877
+  - first:
+      213: -4923313714249024966
+    second: spritesheet (1) 1_878
+  - first:
+      213: 8097308444975242496
+    second: spritesheet (1) 1_879
+  - first:
+      213: -4618132906077989961
+    second: spritesheet (1) 1_880
+  - first:
+      213: 4077856480732382611
+    second: spritesheet (1) 1_881
+  - first:
+      213: -3802628675655155172
+    second: spritesheet (1) 1_882
+  - first:
+      213: -5289695570045423023
+    second: spritesheet (1) 1_883
+  - first:
+      213: -5690111440394642469
+    second: spritesheet (1) 1_884
+  - first:
+      213: -6979003693948758668
+    second: spritesheet (1) 1_885
+  - first:
+      213: 2860959311523385200
+    second: spritesheet (1) 1_886
+  - first:
+      213: -4565544356918532439
+    second: spritesheet (1) 1_887
+  - first:
+      213: -432500912187850687
+    second: spritesheet (1) 1_888
+  - first:
+      213: -601373975408913058
+    second: spritesheet (1) 1_889
+  - first:
+      213: 2369988747842250527
+    second: spritesheet (1) 1_890
+  - first:
+      213: 4457798586718630458
+    second: spritesheet (1) 1_891
+  - first:
+      213: 5153896315460123456
+    second: spritesheet (1) 1_892
+  - first:
+      213: -584337321468794594
+    second: spritesheet (1) 1_893
+  - first:
+      213: 7386233052404282403
+    second: spritesheet (1) 1_894
+  - first:
+      213: 4749130245885440345
+    second: spritesheet (1) 1_895
+  - first:
+      213: -3984674974620899366
+    second: spritesheet (1) 1_896
+  - first:
+      213: -2271896196015466391
+    second: spritesheet (1) 1_897
+  - first:
+      213: 8594148718996848750
+    second: spritesheet (1) 1_898
+  - first:
+      213: -5713885494090520906
+    second: spritesheet (1) 1_899
+  - first:
+      213: -7225594616125090418
+    second: spritesheet (1) 1_900
+  - first:
+      213: 312043427711901442
+    second: spritesheet (1) 1_901
+  - first:
+      213: -5459032096495864954
+    second: spritesheet (1) 1_902
+  - first:
+      213: 4809966951815222841
+    second: spritesheet (1) 1_903
+  - first:
+      213: 6370260129592112946
+    second: spritesheet (1) 1_904
+  - first:
+      213: 8741079831939238862
+    second: spritesheet (1) 1_905
+  - first:
+      213: 2036776409207600478
+    second: spritesheet (1) 1_906
+  - first:
+      213: -3343090240616616674
+    second: spritesheet (1) 1_907
+  - first:
+      213: 3325400061975929914
+    second: spritesheet (1) 1_908
+  - first:
+      213: -4694518870548605635
+    second: spritesheet (1) 1_909
+  - first:
+      213: 5806729409922592566
+    second: spritesheet (1) 1_910
+  - first:
+      213: 6909450081276555776
+    second: spritesheet (1) 1_911
+  - first:
+      213: 731083345895085579
+    second: spritesheet (1) 1_912
+  - first:
+      213: -6284951717451484076
+    second: spritesheet (1) 1_913
+  - first:
+      213: -8318554909291944745
+    second: spritesheet (1) 1_914
+  - first:
+      213: -7034155348082710882
+    second: spritesheet (1) 1_915
+  - first:
+      213: 3763206237819942563
+    second: spritesheet (1) 1_916
+  - first:
+      213: -3708470059004832602
+    second: spritesheet (1) 1_917
+  - first:
+      213: 7964218802667250298
+    second: spritesheet (1) 1_918
+  - first:
+      213: 5162074669617579992
+    second: spritesheet (1) 1_919
+  - first:
+      213: -6364533679040426206
+    second: spritesheet (1) 1_920
+  - first:
+      213: 8859896630416537255
+    second: spritesheet (1) 1_921
+  - first:
+      213: 900592331918405019
+    second: spritesheet (1) 1_922
+  - first:
+      213: 3960356087253108394
+    second: spritesheet (1) 1_923
+  - first:
+      213: -8751669960322125641
+    second: spritesheet (1) 1_924
+  - first:
+      213: -4647230369049901600
+    second: spritesheet (1) 1_925
+  - first:
+      213: 3271107501655892862
+    second: spritesheet (1) 1_926
+  - first:
+      213: -2890107484258784342
+    second: spritesheet (1) 1_927
+  - first:
+      213: 6394232553425847859
+    second: spritesheet (1) 1_928
+  - first:
+      213: 2415834250207652084
+    second: spritesheet (1) 1_929
+  - first:
+      213: 6641323558218619589
+    second: spritesheet (1) 1_930
+  - first:
+      213: -4436336950571043164
+    second: spritesheet (1) 1_931
+  - first:
+      213: -582144157192210320
+    second: spritesheet (1) 1_932
+  - first:
+      213: -7305709616746521048
+    second: spritesheet (1) 1_933
+  - first:
+      213: -947173561661887404
+    second: spritesheet (1) 1_934
+  - first:
+      213: -4557042839160103854
+    second: spritesheet (1) 1_935
+  - first:
+      213: -5280580740039758795
+    second: spritesheet (1) 1_936
+  - first:
+      213: 645218997118298553
+    second: spritesheet (1) 1_937
+  - first:
+      213: 4690678980662184063
+    second: spritesheet (1) 1_938
+  - first:
+      213: 4363962000241558133
+    second: spritesheet (1) 1_939
+  - first:
+      213: 4320372608069249720
+    second: spritesheet (1) 1_940
+  - first:
+      213: -8488113082613224714
+    second: spritesheet (1) 1_941
+  - first:
+      213: -1033524969533485050
+    second: spritesheet (1) 1_942
+  - first:
+      213: 7129963568621316150
+    second: spritesheet (1) 1_943
+  - first:
+      213: 4138241638937941757
+    second: spritesheet (1) 1_944
+  - first:
+      213: -5630826090849436427
+    second: spritesheet (1) 1_945
+  - first:
+      213: 4394084109527404720
+    second: spritesheet (1) 1_946
+  - first:
+      213: -3476453334494851287
+    second: spritesheet (1) 1_947
+  - first:
+      213: -1561037332286895823
+    second: spritesheet (1) 1_948
+  - first:
+      213: -3230455663459663200
+    second: spritesheet (1) 1_949
+  - first:
+      213: 986728468627062977
+    second: spritesheet (1) 1_950
+  - first:
+      213: -1807847884642612300
+    second: spritesheet (1) 1_951
+  - first:
+      213: -3100134240364085263
+    second: spritesheet (1) 1_952
+  - first:
+      213: 6211181992829619381
+    second: spritesheet (1) 1_953
+  - first:
+      213: -6830147607362065605
+    second: spritesheet (1) 1_954
+  - first:
+      213: -4542165431145912455
+    second: spritesheet (1) 1_955
+  - first:
+      213: -7099140792979325377
+    second: spritesheet (1) 1_956
+  - first:
+      213: 2573405308605639235
+    second: spritesheet (1) 1_957
+  - first:
+      213: 2518529344966469211
+    second: spritesheet (1) 1_958
+  - first:
+      213: -9021084469616726517
+    second: spritesheet (1) 1_959
+  - first:
+      213: 1130198412161501163
+    second: spritesheet (1) 1_960
+  - first:
+      213: -2919669449986155091
+    second: spritesheet (1) 1_961
+  - first:
+      213: -6601682544221475679
+    second: spritesheet (1) 1_962
+  - first:
+      213: 5499614723983336468
+    second: spritesheet (1) 1_963
+  - first:
+      213: 2780005762315668683
+    second: spritesheet (1) 1_964
+  - first:
+      213: 1359355938541878271
+    second: spritesheet (1) 1_965
+  - first:
+      213: -761902303966628057
+    second: spritesheet (1) 1_966
+  - first:
+      213: -7038744888808769867
+    second: spritesheet (1) 1_967
+  - first:
+      213: -6539864498938254128
+    second: spritesheet (1) 1_968
+  - first:
+      213: -3462026779863357059
+    second: spritesheet (1) 1_969
+  - first:
+      213: 5783939552730920014
+    second: spritesheet (1) 1_970
+  - first:
+      213: 8321698931383769106
+    second: spritesheet (1) 1_971
+  - first:
+      213: -2128062840890211042
+    second: spritesheet (1) 1_972
+  - first:
+      213: -760036040660058662
+    second: spritesheet (1) 1_973
+  - first:
+      213: -1814828971744653670
+    second: spritesheet (1) 1_974
+  - first:
+      213: -8638299268016035720
+    second: spritesheet (1) 1_975
+  - first:
+      213: 6690590717979771577
+    second: spritesheet (1) 1_976
+  - first:
+      213: -7357867894008361017
+    second: spritesheet (1) 1_977
+  - first:
+      213: -81948741102763148
+    second: spritesheet (1) 1_978
+  - first:
+      213: -8494551698895209150
+    second: spritesheet (1) 1_979
+  - first:
+      213: 383819272881008485
+    second: spritesheet (1) 1_980
+  - first:
+      213: 173583941155945172
+    second: spritesheet (1) 1_981
+  - first:
+      213: 6134365282016712295
+    second: spritesheet (1) 1_982
+  - first:
+      213: -150640357544294951
+    second: spritesheet (1) 1_983
+  - first:
+      213: 3196419626606623233
+    second: spritesheet (1) 1_984
+  - first:
+      213: 5775815630613457311
+    second: spritesheet (1) 1_985
+  - first:
+      213: 4655898701696064001
+    second: spritesheet (1) 1_986
+  - first:
+      213: 3768297156138836843
+    second: spritesheet (1) 1_987
+  - first:
+      213: -1172919049193420262
+    second: spritesheet (1) 1_988
+  - first:
+      213: -2275585277570441122
+    second: spritesheet (1) 1_989
+  - first:
+      213: 8278525105645381561
+    second: spritesheet (1) 1_990
+  - first:
+      213: 52367369077251834
+    second: spritesheet (1) 1_991
+  - first:
+      213: -2500233253421777035
+    second: spritesheet (1) 1_992
+  - first:
+      213: 6479485319419736411
+    second: spritesheet (1) 1_993
+  - first:
+      213: -3459822492801218930
+    second: spritesheet (1) 1_994
+  - first:
+      213: -442801007946869732
+    second: spritesheet (1) 1_995
+  - first:
+      213: 5274392580817697543
+    second: spritesheet (1) 1_996
+  - first:
+      213: 1416127122558702761
+    second: spritesheet (1) 1_997
+  - first:
+      213: -6937730926886718400
+    second: spritesheet (1) 1_998
+  - first:
+      213: -6546250813802395904
+    second: spritesheet (1) 1_999
+  - first:
+      213: -4532108514268234091
+    second: spritesheet (1) 1_1000
+  - first:
+      213: -5939726871962560098
+    second: spritesheet (1) 1_1001
+  - first:
+      213: -6526925080512625471
+    second: spritesheet (1) 1_1002
+  - first:
+      213: 1837568191186104765
+    second: spritesheet (1) 1_1003
+  - first:
+      213: -3700000411243099857
+    second: spritesheet (1) 1_1004
+  - first:
+      213: -5170074162198053891
+    second: spritesheet (1) 1_1005
+  - first:
+      213: -6928075129552494725
+    second: spritesheet (1) 1_1006
+  - first:
+      213: -8478893999565162504
+    second: spritesheet (1) 1_1007
+  - first:
+      213: -8515894343362070108
+    second: spritesheet (1) 1_1008
+  - first:
+      213: 7564496577496872198
+    second: spritesheet (1) 1_1009
+  - first:
+      213: 8824870069408164849
+    second: spritesheet (1) 1_1010
+  - first:
+      213: -1213873497974155018
+    second: spritesheet (1) 1_1011
+  - first:
+      213: -7825409657747903718
+    second: spritesheet (1) 1_1012
+  - first:
+      213: 8266428146611020502
+    second: spritesheet (1) 1_1013
+  - first:
+      213: -7428380410112651838
+    second: spritesheet (1) 1_1014
+  - first:
+      213: 7656578162517293825
+    second: spritesheet (1) 1_1015
+  - first:
+      213: 6348353861463520308
+    second: spritesheet (1) 1_1016
+  - first:
+      213: -2832674844501146792
+    second: spritesheet (1) 1_1017
+  - first:
+      213: 7651771446039701684
+    second: spritesheet (1) 1_1018
+  - first:
+      213: -5471804167837379882
+    second: spritesheet (1) 1_1019
+  - first:
+      213: 4939293929676635133
+    second: spritesheet (1) 1_1020
+  - first:
+      213: -3196867187278264871
+    second: spritesheet (1) 1_1021
+  - first:
+      213: 8219787479495449207
+    second: spritesheet (1) 1_1022
+  - first:
+      213: 929648975559789126
+    second: spritesheet (1) 1_1023
+  - first:
+      213: -7290871550421742187
+    second: spritesheet (1) 1_1024
+  - first:
+      213: -5893309990588840423
+    second: spritesheet (1) 1_1025
+  - first:
+      213: 4760087595297223827
+    second: spritesheet (1) 1_1026
+  - first:
+      213: 2871399207394897887
+    second: spritesheet (1) 1_1027
+  - first:
+      213: 792462372864522238
+    second: spritesheet (1) 1_1028
+  - first:
+      213: 3449049451712897374
+    second: spritesheet (1) 1_1029
+  - first:
+      213: -3246346680107741020
+    second: spritesheet (1) 1_1030
+  - first:
+      213: 7420179608239129664
+    second: spritesheet (1) 1_1031
+  - first:
+      213: 8106855847678446112
+    second: spritesheet (1) 1_1032
+  - first:
+      213: -4017910880224873217
+    second: spritesheet (1) 1_1033
+  - first:
+      213: 8073175413369867551
+    second: spritesheet (1) 1_1034
+  - first:
+      213: 1754865115815939005
+    second: spritesheet (1) 1_1035
+  - first:
+      213: 3338731807723863978
+    second: spritesheet (1) 1_1036
+  - first:
+      213: -8985258654318297731
+    second: spritesheet (1) 1_1037
+  - first:
+      213: 8147839672064999159
+    second: spritesheet (1) 1_1038
+  - first:
+      213: 5865859797676888490
+    second: spritesheet (1) 1_1039
+  - first:
+      213: 1705176381211381554
+    second: spritesheet (1) 1_1040
+  - first:
+      213: 6259219252536235258
+    second: spritesheet (1) 1_1041
+  - first:
+      213: 5531430338765048223
+    second: spritesheet (1) 1_1042
+  - first:
+      213: -7457135824406903351
+    second: spritesheet (1) 1_1043
+  - first:
+      213: -1781606769282938836
+    second: spritesheet (1) 1_1044
+  - first:
+      213: 8517581477426903795
+    second: spritesheet (1) 1_1045
+  - first:
+      213: 1713770375031576979
+    second: spritesheet (1) 1_1046
+  - first:
+      213: -3035718766624987856
+    second: spritesheet (1) 1_1047
+  - first:
+      213: -6524391165461943454
+    second: spritesheet (1) 1_1048
+  - first:
+      213: -6302632337065804694
+    second: spritesheet (1) 1_1049
+  - first:
+      213: -5290915965837699795
+    second: spritesheet (1) 1_1050
+  - first:
+      213: -7308629154909440381
+    second: spritesheet (1) 1_1051
+  - first:
+      213: -3765523825759149513
+    second: spritesheet (1) 1_1052
+  - first:
+      213: 4838323114406716065
+    second: spritesheet (1) 1_1053
+  - first:
+      213: -8574101533973356634
+    second: spritesheet (1) 1_1054
+  - first:
+      213: 4268857862398968519
+    second: spritesheet (1) 1_1055
+  - first:
+      213: 5959250298769319947
+    second: spritesheet (1) 1_1056
+  - first:
+      213: -417592664877888024
+    second: spritesheet (1) 1_1057
+  - first:
+      213: 2666418060776360734
+    second: spritesheet (1) 1_1058
+  - first:
+      213: -2793420432029212410
+    second: spritesheet (1) 1_1059
+  - first:
+      213: 4565329453846495671
+    second: spritesheet (1) 1_1060
+  - first:
+      213: 3022385196988041445
+    second: spritesheet (1) 1_1061
+  - first:
+      213: -1577336194180320680
+    second: spritesheet (1) 1_1062
+  - first:
+      213: 8348926531367937022
+    second: spritesheet (1) 1_1063
+  - first:
+      213: -5864599542230973281
+    second: spritesheet (1) 1_1064
+  - first:
+      213: -4858597533308880524
+    second: spritesheet (1) 1_1065
+  - first:
+      213: 5387837702549578772
+    second: spritesheet (1) 1_1066
+  - first:
+      213: 3257625398299572444
+    second: spritesheet (1) 1_1067
+  - first:
+      213: -3655671891700665876
+    second: spritesheet (1) 1_1068
+  - first:
+      213: 5797343411083697482
+    second: spritesheet (1) 1_1069
+  - first:
+      213: -1264674786515155307
+    second: spritesheet (1) 1_1070
+  - first:
+      213: 5632010397220086978
+    second: spritesheet (1) 1_1071
+  - first:
+      213: -6668755245096717640
+    second: spritesheet (1) 1_1072
+  - first:
+      213: 5357335220366860101
+    second: spritesheet (1) 1_1073
+  - first:
+      213: 5481643314833160372
+    second: spritesheet (1) 1_1074
+  - first:
+      213: -5528816165379859380
+    second: spritesheet (1) 1_1075
+  - first:
+      213: 8567311420645554514
+    second: spritesheet (1) 1_1076
+  - first:
+      213: 7035552106203447246
+    second: spritesheet (1) 1_1077
+  - first:
+      213: -7093276451487479127
+    second: spritesheet (1) 1_1078
+  - first:
+      213: -5907309052520271521
+    second: spritesheet (1) 1_1079
+  - first:
+      213: -7620303200155568712
+    second: spritesheet (1) 1_1080
+  - first:
+      213: -1663839133154359917
+    second: spritesheet (1) 1_1081
+  - first:
+      213: -6131879789760376583
+    second: spritesheet (1) 1_1082
+  - first:
+      213: -5864894747474391263
+    second: spritesheet (1) 1_1083
+  - first:
+      213: -7808456144474701213
+    second: spritesheet (1) 1_1084
+  - first:
+      213: 2402766729950244205
+    second: spritesheet (1) 1_1085
+  - first:
+      213: -5029568954947802718
+    second: spritesheet (1) 1_1086
+  - first:
+      213: 4706029871661025440
+    second: spritesheet (1) 1_1087
+  - first:
+      213: -7205333365428656849
+    second: spritesheet (1) 1_1088
+  - first:
+      213: -548923261408061184
+    second: spritesheet (1) 1_1089
+  - first:
+      213: 4914349164456419139
+    second: spritesheet (1) 1_1090
+  - first:
+      213: -7757190692931095712
+    second: spritesheet (1) 1_1091
+  - first:
+      213: -3175238414809659224
+    second: spritesheet (1) 1_1092
+  - first:
+      213: -5944238788403203391
+    second: spritesheet (1) 1_1093
+  - first:
+      213: 8588895821927710936
+    second: spritesheet (1) 1_1094
+  - first:
+      213: 601244061913662483
+    second: spritesheet (1) 1_1095
+  - first:
+      213: 7658162227390187590
+    second: spritesheet (1) 1_1096
+  - first:
+      213: -4409912380134168644
+    second: spritesheet (1) 1_1097
+  - first:
+      213: 8276610006348330626
+    second: spritesheet (1) 1_1098
+  - first:
+      213: -1054175581282593331
+    second: spritesheet (1) 1_1099
+  - first:
+      213: -1119331554885005546
+    second: spritesheet (1) 1_1100
+  - first:
+      213: 3195912949317888574
+    second: spritesheet (1) 1_1101
+  - first:
+      213: -1436467086710872284
+    second: spritesheet (1) 1_1102
+  - first:
+      213: 616172012332422132
+    second: spritesheet (1) 1_1103
+  - first:
+      213: -4733698787235120388
+    second: spritesheet (1) 1_1104
+  - first:
+      213: -7275687840083823644
+    second: spritesheet (1) 1_1105
+  - first:
+      213: 3968127663301174334
+    second: spritesheet (1) 1_1106
+  - first:
+      213: -6997898267616571566
+    second: spritesheet (1) 1_1107
+  - first:
+      213: -4439974665163107095
+    second: spritesheet (1) 1_1108
+  - first:
+      213: -5451401623160935238
+    second: spritesheet (1) 1_1109
+  - first:
+      213: 9172285749502167988
+    second: spritesheet (1) 1_1110
+  - first:
+      213: -3877633246125203473
+    second: spritesheet (1) 1_1111
+  - first:
+      213: -6009929311304411926
+    second: spritesheet (1) 1_1112
+  - first:
+      213: -6353075490309297057
+    second: spritesheet (1) 1_1113
+  - first:
+      213: -7826070885487510874
+    second: spritesheet (1) 1_1114
+  - first:
+      213: -2486825687463658366
+    second: spritesheet (1) 1_1115
+  - first:
+      213: 273276951680056178
+    second: spritesheet (1) 1_1116
+  - first:
+      213: -3229761604915023114
+    second: spritesheet (1) 1_1117
+  - first:
+      213: 118839592759316456
+    second: spritesheet (1) 1_1118
+  - first:
+      213: -2903355767933380951
+    second: spritesheet (1) 1_1119
+  - first:
+      213: -2889310907849130596
+    second: spritesheet (1) 1_1120
+  - first:
+      213: -1239813528618509358
+    second: spritesheet (1) 1_1121
+  - first:
+      213: 431110330958461603
+    second: spritesheet (1) 1_1122
+  - first:
+      213: 7543061480689011633
+    second: spritesheet (1) 1_1123
+  - first:
+      213: -4837674602560980751
+    second: spritesheet (1) 1_1124
+  - first:
+      213: 5374974107181217010
+    second: spritesheet (1) 1_1125
+  - first:
+      213: -8242200293734485917
+    second: spritesheet (1) 1_1126
+  - first:
+      213: -8514640841008183806
+    second: spritesheet (1) 1_1127
+  - first:
+      213: 7727756457630175641
+    second: spritesheet (1) 1_1128
+  - first:
+      213: 4134064887945965381
+    second: spritesheet (1) 1_1129
+  - first:
+      213: 400103959782485011
+    second: spritesheet (1) 1_1130
+  - first:
+      213: -3298965150577689162
+    second: spritesheet (1) 1_1131
+  - first:
+      213: -1952993302674145164
+    second: spritesheet (1) 1_1132
+  - first:
+      213: 4881887165144733955
+    second: spritesheet (1) 1_1133
+  - first:
+      213: 4368145046665927672
+    second: spritesheet (1) 1_1134
+  - first:
+      213: 5492027404019336959
+    second: spritesheet (1) 1_1135
+  - first:
+      213: -5077490073472816593
+    second: spritesheet (1) 1_1136
+  - first:
+      213: -4908852687008034905
+    second: spritesheet (1) 1_1137
+  - first:
+      213: 6034028361706892179
+    second: spritesheet (1) 1_1138
+  - first:
+      213: 7952268604227205495
+    second: spritesheet (1) 1_1139
+  - first:
+      213: 2368737298211864115
+    second: spritesheet (1) 1_1140
+  - first:
+      213: 2076426653977435753
+    second: spritesheet (1) 1_1141
+  - first:
+      213: 8679924037403386519
+    second: spritesheet (1) 1_1142
+  - first:
+      213: 2462660865308296545
+    second: spritesheet (1) 1_1143
+  - first:
+      213: -1421804894083265346
+    second: spritesheet (1) 1_1144
+  - first:
+      213: -7267575636758626713
+    second: spritesheet (1) 1_1145
+  - first:
+      213: -2773866557788781173
+    second: spritesheet (1) 1_1146
+  - first:
+      213: -105266321746909474
+    second: spritesheet (1) 1_1147
+  - first:
+      213: -6322778251083078001
+    second: spritesheet (1) 1_1148
+  - first:
+      213: -9150611620034865991
+    second: spritesheet (1) 1_1149
+  - first:
+      213: -9193824274119908885
+    second: spritesheet (1) 1_1150
+  - first:
+      213: 36589533517381198
+    second: spritesheet (1) 1_1151
+  - first:
+      213: -405647954720754160
+    second: spritesheet (1) 1_1152
+  - first:
+      213: -4870354549051004498
+    second: spritesheet (1) 1_1153
+  - first:
+      213: 1235405394440868471
+    second: spritesheet (1) 1_1154
+  - first:
+      213: -5806506346361216498
+    second: spritesheet (1) 1_1155
+  - first:
+      213: -1408431526388513699
+    second: spritesheet (1) 1_1156
+  - first:
+      213: -224262114009236031
+    second: spritesheet (1) 1_1157
+  - first:
+      213: 5993960841868116767
+    second: spritesheet (1) 1_1158
+  - first:
+      213: 1333265373012498501
+    second: spritesheet (1) 1_1159
+  - first:
+      213: -1833377738093564282
+    second: spritesheet (1) 1_1160
+  - first:
+      213: 5216138237518021523
+    second: spritesheet (1) 1_1161
+  - first:
+      213: -4471509206929625391
+    second: spritesheet (1) 1_1162
+  - first:
+      213: 5677186698816767139
+    second: spritesheet (1) 1_1163
+  - first:
+      213: 8276037568714492060
+    second: spritesheet (1) 1_1164
+  - first:
+      213: 483696881221873885
+    second: spritesheet (1) 1_1165
+  - first:
+      213: -7592489000797191511
+    second: spritesheet (1) 1_1166
+  - first:
+      213: 8063323330554558565
+    second: spritesheet (1) 1_1167
+  - first:
+      213: -7058424324534305782
+    second: spritesheet (1) 1_1168
+  - first:
+      213: -4512262245736667647
+    second: spritesheet (1) 1_1169
+  - first:
+      213: -8563329868794511642
+    second: spritesheet (1) 1_1170
+  - first:
+      213: -4588487522930105459
+    second: spritesheet (1) 1_1171
+  - first:
+      213: -8376961115817129354
+    second: spritesheet (1) 1_1172
+  - first:
+      213: 4644497338568785187
+    second: spritesheet (1) 1_1173
+  - first:
+      213: 2824094665649885041
+    second: spritesheet (1) 1_1174
+  - first:
+      213: 7721810293238289494
+    second: spritesheet (1) 1_1175
+  - first:
+      213: -2016043015026258855
+    second: spritesheet (1) 1_1176
+  - first:
+      213: 2975883449137199201
+    second: spritesheet (1) 1_1177
+  - first:
+      213: 2511363780273000467
+    second: spritesheet (1) 1_1178
+  - first:
+      213: 2456486569561242102
+    second: spritesheet (1) 1_1179
+  - first:
+      213: 8935278306962843195
+    second: spritesheet (1) 1_1180
+  - first:
+      213: 3997186663150298628
+    second: spritesheet (1) 1_1181
+  - first:
+      213: 5612080322045552786
+    second: spritesheet (1) 1_1182
+  - first:
+      213: -7162176967579523794
+    second: spritesheet (1) 1_1183
+  - first:
+      213: 5552280917307804789
+    second: spritesheet (1) 1_1184
+  - first:
+      213: -2222208328458870860
+    second: spritesheet (1) 1_1185
+  - first:
+      213: 834532481758186692
+    second: spritesheet (1) 1_1186
+  - first:
+      213: 8422290399606207933
+    second: spritesheet (1) 1_1187
+  - first:
+      213: 9174385004656711931
+    second: spritesheet (1) 1_1188
+  - first:
+      213: -6684126691888208496
+    second: spritesheet (1) 1_1189
+  - first:
+      213: 6950470325307014669
+    second: spritesheet (1) 1_1190
+  - first:
+      213: 3308229538299701091
+    second: spritesheet (1) 1_1191
+  - first:
+      213: 2365572945204745150
+    second: spritesheet (1) 1_1192
+  - first:
+      213: -5535670926023342498
+    second: spritesheet (1) 1_1193
+  - first:
+      213: -5591050108605842200
+    second: spritesheet (1) 1_1194
+  - first:
+      213: 2974175718979802108
+    second: spritesheet (1) 1_1195
+  - first:
+      213: 2555855363116120766
+    second: spritesheet (1) 1_1196
+  - first:
+      213: 1312221412247945081
+    second: spritesheet (1) 1_1197
+  - first:
+      213: 3033009385560946892
+    second: spritesheet (1) 1_1198
+  - first:
+      213: -2084711318361504490
+    second: spritesheet (1) 1_1199
+  - first:
+      213: -462994514429575926
+    second: spritesheet (1) 1_1200
+  - first:
+      213: -4141933290828687522
+    second: spritesheet (1) 1_1201
+  - first:
+      213: -819945729326660094
+    second: spritesheet (1) 1_1202
+  - first:
+      213: -1788681317473531606
+    second: spritesheet (1) 1_1203
+  - first:
+      213: -2777982248807018373
+    second: spritesheet (1) 1_1204
+  - first:
+      213: -5458972123551371806
+    second: spritesheet (1) 1_1205
+  - first:
+      213: -6392245149538109100
+    second: spritesheet (1) 1_1206
+  - first:
+      213: -8573496857763852735
+    second: spritesheet (1) 1_1207
+  - first:
+      213: -6713741236285480344
+    second: spritesheet (1) 1_1208
+  - first:
+      213: 6304518828879403935
+    second: spritesheet (1) 1_1209
+  - first:
+      213: -6568370398562480057
+    second: spritesheet (1) 1_1210
+  - first:
+      213: -7219270420527834364
+    second: spritesheet (1) 1_1211
+  - first:
+      213: -2531326034990347781
+    second: spritesheet (1) 1_1212
+  - first:
+      213: -7294110593600817643
+    second: spritesheet (1) 1_1213
+  - first:
+      213: -4231164630644941381
+    second: spritesheet (1) 1_1214
+  - first:
+      213: -3074458796688786078
+    second: spritesheet (1) 1_1215
+  - first:
+      213: -3768200615430736590
+    second: spritesheet (1) 1_1216
+  - first:
+      213: 1999601055556557063
+    second: spritesheet (1) 1_1217
+  - first:
+      213: 713705537223028398
+    second: spritesheet (1) 1_1218
+  - first:
+      213: -929815794146375234
+    second: spritesheet (1) 1_1219
+  - first:
+      213: 8761407674851331470
+    second: spritesheet (1) 1_1220
+  - first:
+      213: 4305128301382495425
+    second: spritesheet (1) 1_1221
+  - first:
+      213: 1675491383522914612
+    second: spritesheet (1) 1_1222
+  - first:
+      213: 4934629987855202680
+    second: spritesheet (1) 1_1223
+  - first:
+      213: -3551518625324877624
+    second: spritesheet (1) 1_1224
+  - first:
+      213: -5393547904175016295
+    second: spritesheet (1) 1_1225
+  - first:
+      213: -701158715850492240
+    second: spritesheet (1) 1_1226
+  - first:
+      213: 1687899343804839278
+    second: spritesheet (1) 1_1227
+  - first:
+      213: 4319429050699079387
+    second: spritesheet (1) 1_1228
+  - first:
+      213: -7958177891550997852
+    second: spritesheet (1) 1_1229
+  - first:
+      213: -8169860335475321329
+    second: spritesheet (1) 1_1230
+  - first:
+      213: -5704844049766213449
+    second: spritesheet (1) 1_1231
+  - first:
+      213: 4996709231469901908
+    second: spritesheet (1) 1_1232
+  - first:
+      213: -4067103701617373591
+    second: spritesheet (1) 1_1233
+  - first:
+      213: 990854331851584185
+    second: spritesheet (1) 1_1234
+  - first:
+      213: -9035225564609829414
+    second: spritesheet (1) 1_1235
+  - first:
+      213: -8643378956037539962
+    second: spritesheet (1) 1_1236
+  - first:
+      213: 8081661867623287091
+    second: spritesheet (1) 1_1237
+  - first:
+      213: 8771349922713935894
+    second: spritesheet (1) 1_1238
+  - first:
+      213: -619151904737395886
+    second: spritesheet (1) 1_1239
+  - first:
+      213: 3884082624664506629
+    second: spritesheet (1) 1_1240
+  - first:
+      213: 9010322651621244006
+    second: spritesheet (1) 1_1241
+  - first:
+      213: 10647154798563455
+    second: spritesheet (1) 1_1242
+  - first:
+      213: 893577563685048945
+    second: spritesheet (1) 1_1243
+  - first:
+      213: -8942659418044511227
+    second: spritesheet (1) 1_1244
+  - first:
+      213: 2072445386937015448
+    second: spritesheet (1) 1_1245
+  - first:
+      213: -5476683233915919167
+    second: spritesheet (1) 1_1246
+  - first:
+      213: -1281388412067733377
+    second: spritesheet (1) 1_1247
+  - first:
+      213: 3749273764675222928
+    second: spritesheet (1) 1_1248
+  - first:
+      213: -2084399504299915451
+    second: spritesheet (1) 1_1249
+  - first:
+      213: 7578409120656769493
+    second: spritesheet (1) 1_1250
+  - first:
+      213: 5994555316047852357
+    second: spritesheet (1) 1_1251
+  - first:
+      213: -8893510211405333426
+    second: spritesheet (1) 1_1252
+  - first:
+      213: -1306610855057371258
+    second: spritesheet (1) 1_1253
+  - first:
+      213: -4377643722331335880
+    second: spritesheet (1) 1_1254
+  - first:
+      213: -4031760631861513352
+    second: spritesheet (1) 1_1255
+  - first:
+      213: -3251988438587884840
+    second: spritesheet (1) 1_1256
+  - first:
+      213: -8655750222110276072
+    second: spritesheet (1) 1_1257
+  - first:
+      213: -5170834836133955254
+    second: spritesheet (1) 1_1258
+  - first:
+      213: -4008284270605121157
+    second: spritesheet (1) 1_1259
+  - first:
+      213: -5335169324410666095
+    second: spritesheet (1) 1_1260
+  - first:
+      213: -2739558868211665634
+    second: spritesheet (1) 1_1261
+  - first:
+      213: 7594012362390054956
+    second: spritesheet (1) 1_1262
+  - first:
+      213: -205970224980957617
+    second: spritesheet (1) 1_1263
+  - first:
+      213: -1611187594608924620
+    second: spritesheet (1) 1_1264
+  - first:
+      213: 3148273678393745718
+    second: spritesheet (1) 1_1265
+  - first:
+      213: -8687627795993075900
+    second: spritesheet (1) 1_1266
+  - first:
+      213: 3735127374013077958
+    second: spritesheet (1) 1_1267
+  - first:
+      213: 1091020493505250360
+    second: spritesheet (1) 1_1268
+  - first:
+      213: -3793417579637637914
+    second: spritesheet (1) 1_1269
+  - first:
+      213: -2822083963330538548
+    second: spritesheet (1) 1_1270
+  - first:
+      213: -6566585889302235343
+    second: spritesheet (1) 1_1271
+  - first:
+      213: -6623786311501563342
+    second: spritesheet (1) 1_1272
+  - first:
+      213: 8327156493164434394
+    second: spritesheet (1) 1_1273
+  - first:
+      213: -1881505455758143685
+    second: spritesheet (1) 1_1274
+  - first:
+      213: -6243403367884707443
+    second: spritesheet (1) 1_1275
+  - first:
+      213: 3031017821201036030
+    second: spritesheet (1) 1_1276
+  - first:
+      213: -7991280983951267945
+    second: spritesheet (1) 1_1277
+  - first:
+      213: 8184306792283343409
+    second: spritesheet (1) 1_1278
+  - first:
+      213: 7739199317459506971
+    second: spritesheet (1) 1_1279
+  - first:
+      213: 5285183884605742802
+    second: spritesheet (1) 1_1280
+  - first:
+      213: 582098629637115734
+    second: spritesheet (1) 1_1281
+  - first:
+      213: 6890533065895126563
+    second: spritesheet (1) 1_1282
+  - first:
+      213: -8224354670794234444
+    second: spritesheet (1) 1_1283
+  - first:
+      213: 3153970980754351636
+    second: spritesheet (1) 1_1284
+  - first:
+      213: -1733838272955076917
+    second: spritesheet (1) 1_1285
+  - first:
+      213: 8924857551207665862
+    second: spritesheet (1) 1_1286
+  - first:
+      213: 2468223506449608893
+    second: spritesheet (1) 1_1287
+  - first:
+      213: -2949471073349078419
+    second: spritesheet (1) 1_1288
+  - first:
+      213: 1743616950020920258
+    second: spritesheet (1) 1_1289
+  - first:
+      213: -4665101568824479663
+    second: spritesheet (1) 1_1290
+  - first:
+      213: 8253886002340831282
+    second: spritesheet (1) 1_1291
+  - first:
+      213: 2647993963728691500
+    second: spritesheet (1) 1_1292
+  - first:
+      213: -7817571204660621264
+    second: spritesheet (1) 1_1293
+  - first:
+      213: 8744551035517483336
+    second: spritesheet (1) 1_1294
+  - first:
+      213: -2883145598669495016
+    second: spritesheet (1) 1_1295
+  - first:
+      213: -53714790467798622
+    second: spritesheet (1) 1_1296
+  - first:
+      213: -3956041809971128232
+    second: spritesheet (1) 1_1297
+  - first:
+      213: -928699477839727973
+    second: spritesheet (1) 1_1298
+  - first:
+      213: 2747910768694818814
+    second: spritesheet (1) 1_1299
+  - first:
+      213: 5564060807938755457
+    second: spritesheet (1) 1_1300
+  - first:
+      213: 7371498432512449879
+    second: spritesheet (1) 1_1301
+  - first:
+      213: -561267617489499589
+    second: spritesheet (1) 1_1302
+  - first:
+      213: 2972641638020633132
+    second: spritesheet (1) 1_1303
+  - first:
+      213: -4130607482774911883
+    second: spritesheet (1) 1_1304
+  - first:
+      213: 448048531614417983
+    second: spritesheet (1) 1_1305
+  - first:
+      213: 8593657946637476851
+    second: spritesheet (1) 1_1306
+  - first:
+      213: -827228251495067108
+    second: spritesheet (1) 1_1307
+  - first:
+      213: 332115336433358268
+    second: spritesheet (1) 1_1308
+  - first:
+      213: -3140685233510649250
+    second: spritesheet (1) 1_1309
+  - first:
+      213: 6880916814234967708
+    second: spritesheet (1) 1_1310
+  - first:
+      213: -6568923606935241923
+    second: spritesheet (1) 1_1311
+  - first:
+      213: -3898485841863711635
+    second: spritesheet (1) 1_1312
+  - first:
+      213: -5473863801977067393
+    second: spritesheet (1) 1_1313
+  - first:
+      213: -5425420407044909942
+    second: spritesheet (1) 1_1314
+  - first:
+      213: -146677885120238414
+    second: spritesheet (1) 1_1315
+  - first:
+      213: 7391504951801482749
+    second: spritesheet (1) 1_1316
+  - first:
+      213: -551894765730227014
+    second: spritesheet (1) 1_1317
+  - first:
+      213: 4686142814253425359
+    second: spritesheet (1) 1_1318
+  - first:
+      213: -5075159388057993586
+    second: spritesheet (1) 1_1319
+  - first:
+      213: 6842267569458363747
+    second: spritesheet (1) 1_1320
+  - first:
+      213: -7780405604688227585
+    second: spritesheet (1) 1_1321
+  - first:
+      213: 9137654773073229801
+    second: spritesheet (1) 1_1322
+  - first:
+      213: 7690870706660215023
+    second: spritesheet (1) 1_1323
+  - first:
+      213: 5181384476369988443
+    second: spritesheet (1) 1_1324
+  - first:
+      213: 2056844208529572724
+    second: spritesheet (1) 1_1325
+  - first:
+      213: 1908670747283379011
+    second: spritesheet (1) 1_1326
+  - first:
+      213: -205796658253342072
+    second: spritesheet (1) 1_1327
+  - first:
+      213: -3076890685909265882
+    second: spritesheet (1) 1_1328
+  - first:
+      213: 8559787243802672080
+    second: spritesheet (1) 1_1329
+  - first:
+      213: -1385446637986996225
+    second: spritesheet (1) 1_1330
+  - first:
+      213: -5612369589619909703
+    second: spritesheet (1) 1_1331
+  - first:
+      213: -7599232878465486637
+    second: spritesheet (1) 1_1332
+  - first:
+      213: 3263004666592443630
+    second: spritesheet (1) 1_1333
+  - first:
+      213: 2438524585039116698
+    second: spritesheet (1) 1_1334
+  - first:
+      213: 1538339101259608031
+    second: spritesheet (1) 1_1335
+  - first:
+      213: -7708424287036711394
+    second: spritesheet (1) 1_1336
+  - first:
+      213: -1478249757820177793
+    second: spritesheet (1) 1_1337
+  - first:
+      213: 4697115854382731056
+    second: spritesheet (1) 1_1338
+  - first:
+      213: -6214778838151785088
+    second: spritesheet (1) 1_1339
+  - first:
+      213: -2878543189200887019
+    second: spritesheet (1) 1_1340
+  - first:
+      213: 3688575551849035753
+    second: spritesheet (1) 1_1341
+  - first:
+      213: 6717157280430335829
+    second: spritesheet (1) 1_1342
+  - first:
+      213: 7739559182101246925
+    second: spritesheet (1) 1_1343
+  - first:
+      213: -1040797555640753180
+    second: spritesheet (1) 1_1344
+  - first:
+      213: 7890190929823535496
+    second: spritesheet (1) 1_1345
+  - first:
+      213: -2549361042569642163
+    second: spritesheet (1) 1_1346
+  - first:
+      213: -4997389458646841567
+    second: spritesheet (1) 1_1347
+  - first:
+      213: -7881266519410461622
+    second: spritesheet (1) 1_1348
+  - first:
+      213: 7743608154277812323
+    second: spritesheet (1) 1_1349
+  - first:
+      213: -5152359557956303339
+    second: spritesheet (1) 1_1350
+  - first:
+      213: 6476440012543558473
+    second: spritesheet (1) 1_1351
+  - first:
+      213: 366308463883160513
+    second: spritesheet (1) 1_1352
+  - first:
+      213: 3161684447623975281
+    second: spritesheet (1) 1_1353
+  - first:
+      213: -7414148232483598583
+    second: spritesheet (1) 1_1354
+  - first:
+      213: -1441412533394390488
+    second: spritesheet (1) 1_1355
+  - first:
+      213: -3386230252493143141
+    second: spritesheet (1) 1_1356
+  - first:
+      213: -4152626389364406588
+    second: spritesheet (1) 1_1357
+  - first:
+      213: 7197797247385420961
+    second: spritesheet (1) 1_1358
+  - first:
+      213: 93590841868219393
+    second: spritesheet (1) 1_1359
+  - first:
+      213: -2199716066481697703
+    second: spritesheet (1) 1_1360
+  - first:
+      213: 3397818323407367996
+    second: spritesheet (1) 1_1361
+  - first:
+      213: -7429398952729559802
+    second: spritesheet (1) 1_1362
+  - first:
+      213: 59657149539674759
+    second: spritesheet (1) 1_1363
+  - first:
+      213: 6017684289712367574
+    second: spritesheet (1) 1_1364
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spritesheet (1) 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ecbe446164d34100800000000000000
+      internalID: 91149932237339877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e30667085d857a20800000000000000
+      internalID: 3059506931088884704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e71bb7b2edb1fb40800000000000000
+      internalID: 5472363803674613733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b65ab70bee12dd0800000000000000
+      internalID: -2512464675339932799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_4
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a991bf333f623dd40800000000000000
+      internalID: 5607868786997402010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_5
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a10b0f0c61adac60800000000000000
+      internalID: 7831092812548080035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_6
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2304
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8323eed6b94b06940800000000000000
+      internalID: 5287424542190219832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38f93b0d24f12a10800000000000000
+      internalID: 1883054593516632122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_8
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39ae6e87bc545ac0800000000000000
+      internalID: -3867364236566025926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_9
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9edff754c829050800000000000000
+      internalID: 5805857099761969612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_10
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8d95893ae7948d0800000000000000
+      internalID: -2861616847116445489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c74444b3f8577c10800000000000000
+      internalID: 2051205959015221185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_12
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dbf9d3a605d0d90800000000000000
+      internalID: -7129954217826992861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_13
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1920
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646d3eda47345f5f0800000000000000
+      internalID: -723597996710439354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04451473a21384e60800000000000000
+      internalID: 7946655599880655936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254e3019e05aad740800000000000000
+      internalID: 5177632203596883026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cb3ff3fb3abd210800000000000000
+      internalID: 1358859754389355529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_17
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a8952c1327cf250800000000000000
+      internalID: 5979779963280787983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_18
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695bba02e63b26910800000000000000
+      internalID: 1829221684241741206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_19
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d746bcc4e436f300800000000000000
+      internalID: 285473783676291028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_20
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d660a4945f57780800000000000000
+      internalID: -8685766611190780544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6eb7545e50f814b0800000000000000
+      internalID: -5469357459508838801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_22
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead340e7bf5baee80800000000000000
+      internalID: -8148500484017865298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5f6452a686e6c00800000000000000
+      internalID: 895768180994536910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_24
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb2531452847d850800000000000000
+      internalID: 6401664720175442866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_25
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b45d26a1d9ec8e0800000000000000
+      internalID: -1671225675055019214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_26
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01efb94ba291f990800000000000000
+      internalID: -7353935452144934646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_27
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a88ac8bc2b5067b0800000000000000
+      internalID: -5233082519367546717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16eb4b0ce62e06db0800000000000000
+      internalID: -4800588237469598111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_29
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55733ef706a9b8f0800000000000000
+      internalID: -524205328352184994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_30
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c85291ecdefc0d90800000000000000
+      internalID: -7130043885403612986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_31
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 768
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db1eec659f3b3f20800000000000000
+      internalID: 3403383854418762705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_32
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b906f3336f32d9cc0800000000000000
+      internalID: -3702763778299961189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_33
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 768
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af293192effc27d0800000000000000
+      internalID: -2941695108015640671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_34
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2187d8ba486f0ea70800000000000000
+      internalID: 8854347917084686354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0f0496bbd48d4f0800000000000000
+      internalID: -803807066165546799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_36
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649729db0abeec0b0800000000000000
+      internalID: -5706364602224051898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_37
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b94b3227a93d780800000000000000
+      internalID: -8659407843487343750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_38
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1233e1ee9b953d00800000000000000
+      internalID: 951838002955629085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_39
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 384
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb95fda3e1791250800000000000000
+      internalID: 5915884808217926584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_40
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 384
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d6cbeef0cd2b9f0800000000000000
+      internalID: -454058651423052418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_41
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 384
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac201b9c0a270f200800000000000000
+      internalID: 211795217390568138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet (1) 1_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e9c177e2fc2c500800000000000000
+      internalID: 415121914145316465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 067d41f60f0d6f547a3ec92c3f90d86f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":384.0,"y":384.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      spritesheet (1) 1_0: 91149932237339877
+      spritesheet (1) 1_1: 3059506931088884704
+      spritesheet (1) 1_10: -2861616847116445489
+      spritesheet (1) 1_11: 2051205959015221185
+      spritesheet (1) 1_12: -7129954217826992861
+      spritesheet (1) 1_13: -723597996710439354
+      spritesheet (1) 1_14: 7946655599880655936
+      spritesheet (1) 1_15: 5177632203596883026
+      spritesheet (1) 1_16: 1358859754389355529
+      spritesheet (1) 1_17: 5979779963280787983
+      spritesheet (1) 1_18: 1829221684241741206
+      spritesheet (1) 1_19: 285473783676291028
+      spritesheet (1) 1_2: 5472363803674613733
+      spritesheet (1) 1_20: -8685766611190780544
+      spritesheet (1) 1_21: -5469357459508838801
+      spritesheet (1) 1_22: -8148500484017865298
+      spritesheet (1) 1_23: 895768180994536910
+      spritesheet (1) 1_24: 6401664720175442866
+      spritesheet (1) 1_25: -1671225675055019214
+      spritesheet (1) 1_26: -7353935452144934646
+      spritesheet (1) 1_27: -5233082519367546717
+      spritesheet (1) 1_28: -4800588237469598111
+      spritesheet (1) 1_29: -524205328352184994
+      spritesheet (1) 1_3: -2512464675339932799
+      spritesheet (1) 1_30: -7130043885403612986
+      spritesheet (1) 1_31: 3403383854418762705
+      spritesheet (1) 1_32: -3702763778299961189
+      spritesheet (1) 1_33: -2941695108015640671
+      spritesheet (1) 1_34: 8854347917084686354
+      spritesheet (1) 1_35: -803807066165546799
+      spritesheet (1) 1_36: -5706364602224051898
+      spritesheet (1) 1_37: -8659407843487343750
+      spritesheet (1) 1_38: 951838002955629085
+      spritesheet (1) 1_39: 5915884808217926584
+      spritesheet (1) 1_4: 5607868786997402010
+      spritesheet (1) 1_40: -454058651423052418
+      spritesheet (1) 1_41: 211795217390568138
+      spritesheet (1) 1_42: 415121914145316465
+      spritesheet (1) 1_5: 7831092812548080035
+      spritesheet (1) 1_6: 5287424542190219832
+      spritesheet (1) 1_7: 1883054593516632122
+      spritesheet (1) 1_8: -3867364236566025926
+      spritesheet (1) 1_9: 5805857099761969612
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

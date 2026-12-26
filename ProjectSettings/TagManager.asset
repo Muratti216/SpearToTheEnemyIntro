@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Zemin
   - Coin
+  - Enemy
   layers:
   - Default
   - TransparentFX

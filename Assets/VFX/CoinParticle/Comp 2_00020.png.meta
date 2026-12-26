@@ -1,0 +1,1976 @@
+fileFormatVersion: 2
+guid: 6747ef164b229494cb03852506951fdf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2660905206539675465
+    second: Comp 2_00020_0
+  - first:
+      213: -237262750606225984
+    second: Comp 2_00020_1
+  - first:
+      213: 513658456714013897
+    second: Comp 2_00020_2
+  - first:
+      213: -3371290871146725566
+    second: Comp 2_00020_3
+  - first:
+      213: -9172458355858785067
+    second: Comp 2_00020_4
+  - first:
+      213: 1763764060213396389
+    second: Comp 2_00020_5
+  - first:
+      213: -5335831790166190006
+    second: Comp 2_00020_6
+  - first:
+      213: -9123150686298290329
+    second: Comp 2_00020_7
+  - first:
+      213: -5547193059227005313
+    second: Comp 2_00020_8
+  - first:
+      213: 2035193543924876010
+    second: Comp 2_00020_9
+  - first:
+      213: -6364631274501145993
+    second: Comp 2_00020_10
+  - first:
+      213: -2656175252936386647
+    second: Comp 2_00020_11
+  - first:
+      213: 9150928242894510291
+    second: Comp 2_00020_12
+  - first:
+      213: -5014999920969063259
+    second: Comp 2_00020_13
+  - first:
+      213: -6276617277422662012
+    second: Comp 2_00020_14
+  - first:
+      213: 2155446493569810393
+    second: Comp 2_00020_15
+  - first:
+      213: 4370161633301426811
+    second: Comp 2_00020_16
+  - first:
+      213: -1866637673279141486
+    second: Comp 2_00020_17
+  - first:
+      213: 2910421403247116952
+    second: Comp 2_00020_18
+  - first:
+      213: 5402628548104611986
+    second: Comp 2_00020_19
+  - first:
+      213: 2620881561789138847
+    second: Comp 2_00020_20
+  - first:
+      213: 3380908781511912077
+    second: Comp 2_00020_21
+  - first:
+      213: -5342185517752386212
+    second: Comp 2_00020_22
+  - first:
+      213: -6350113188487099540
+    second: Comp 2_00020_23
+  - first:
+      213: -9120450038751677235
+    second: Comp 2_00020_24
+  - first:
+      213: -4171295583319387538
+    second: Comp 2_00020_25
+  - first:
+      213: -6056687940049460610
+    second: Comp 2_00020_26
+  - first:
+      213: 1701931247452962106
+    second: Comp 2_00020_27
+  - first:
+      213: 3436570333021525936
+    second: Comp 2_00020_28
+  - first:
+      213: -4895246716052583092
+    second: Comp 2_00020_29
+  - first:
+      213: 7304232572174143138
+    second: Comp 2_00020_30
+  - first:
+      213: -6011174822456006341
+    second: Comp 2_00020_31
+  - first:
+      213: 1003090500073655532
+    second: Comp 2_00020_32
+  - first:
+      213: 2510178432616033071
+    second: Comp 2_00020_33
+  - first:
+      213: -7944152766974199653
+    second: Comp 2_00020_34
+  - first:
+      213: -8879500309695100109
+    second: Comp 2_00020_35
+  - first:
+      213: 8401534352056771869
+    second: Comp 2_00020_36
+  - first:
+      213: -7375857291399182536
+    second: Comp 2_00020_37
+  - first:
+      213: 712484376767498440
+    second: Comp 2_00020_38
+  - first:
+      213: 6081666981551835249
+    second: Comp 2_00020_39
+  - first:
+      213: -1136454955335319543
+    second: Comp 2_00020_40
+  - first:
+      213: 5888074395721359652
+    second: Comp 2_00020_41
+  - first:
+      213: 6890666685471939249
+    second: Comp 2_00020_42
+  - first:
+      213: -8954413285752630014
+    second: Comp 2_00020_43
+  - first:
+      213: 3619783083575394507
+    second: Comp 2_00020_44
+  - first:
+      213: -2155272533903747754
+    second: Comp 2_00020_45
+  - first:
+      213: -6071364809139522995
+    second: Comp 2_00020_46
+  - first:
+      213: -3395514196385771809
+    second: Comp 2_00020_47
+  - first:
+      213: 3715198260550703528
+    second: Comp 2_00020_48
+  - first:
+      213: 4127239564436272810
+    second: Comp 2_00020_49
+  - first:
+      213: 6097598804217293101
+    second: Comp 2_00020_50
+  - first:
+      213: -7215549214510068822
+    second: Comp 2_00020_51
+  - first:
+      213: -3298841773493978827
+    second: Comp 2_00020_52
+  - first:
+      213: -7963642693438905658
+    second: Comp 2_00020_53
+  - first:
+      213: 6104909110572273680
+    second: Comp 2_00020_54
+  - first:
+      213: 6778549503122976067
+    second: Comp 2_00020_55
+  - first:
+      213: -5884732570141376190
+    second: Comp 2_00020_56
+  - first:
+      213: 3272418966867830609
+    second: Comp 2_00020_57
+  - first:
+      213: 8119036102629701666
+    second: Comp 2_00020_58
+  - first:
+      213: -616649393982302804
+    second: Comp 2_00020_59
+  - first:
+      213: -4910816896378387595
+    second: Comp 2_00020_60
+  - first:
+      213: -5786397260669707003
+    second: Comp 2_00020_61
+  - first:
+      213: -6978526275140177100
+    second: Comp 2_00020_62
+  - first:
+      213: -6930140300651459963
+    second: Comp 2_00020_63
+  - first:
+      213: -3415607315004584828
+    second: Comp 2_00020_64
+  - first:
+      213: 877458745611582686
+    second: Comp 2_00020_65
+  - first:
+      213: 7631114365735564361
+    second: Comp 2_00020_66
+  - first:
+      213: -2243655993130765463
+    second: Comp 2_00020_67
+  - first:
+      213: 8994941843006344453
+    second: Comp 2_00020_68
+  - first:
+      213: -6707378036734613070
+    second: Comp 2_00020_69
+  - first:
+      213: -5624718528911340865
+    second: Comp 2_00020_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Comp 2_00020_0
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 244
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8173f00d0921bd0800000000000000
+      internalID: -2660905206539675465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_1
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 254
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd0faf09c215bcf0800000000000000
+      internalID: -237262750606225984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_2
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 251
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc605815a1e02700800000000000000
+      internalID: 513658456714013897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_3
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 217
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f38c680d4c631d0800000000000000
+      internalID: -3371290871146725566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_4
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 243
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc39fd19b1e4b080800000000000000
+      internalID: -9172458355858785067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_5
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 227
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3ce9461162a7810800000000000000
+      internalID: 1763764060213396389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_6
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 239
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4858edd14153f5b0800000000000000
+      internalID: -5335831790166190006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_7
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 235
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76744de89ce046180800000000000000
+      internalID: -9123150686298290329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_8
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 222
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e034c8d496403b0800000000000000
+      internalID: -5547193059227005313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_9
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 223
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae28fcaceb57e3c10800000000000000
+      internalID: 2035193543924876010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_10
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 189
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a740db3994ca7a0800000000000000
+      internalID: -6364631274501145993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_11
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 205
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a71b833eae532bd0800000000000000
+      internalID: -2656175252936386647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_12
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 177
+        width: 54
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d811d2d0c0aefe70800000000000000
+      internalID: 9150928242894510291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_13
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 198
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4e60a7424276ab0800000000000000
+      internalID: -5014999920969063259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_14
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 201
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e842457d9f4e8a0800000000000000
+      internalID: -6276617277422662012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_15
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 207
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dff6957a2fa9ed10800000000000000
+      internalID: 2155446493569810393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_16
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 178
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72f8f3f9dee5ac30800000000000000
+      internalID: 4370161633301426811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_17
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 133
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299c5df0dee5816e0800000000000000
+      internalID: -1866637673279141486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_18
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 182
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8920d3f98d4e36820800000000000000
+      internalID: 2910421403247116952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_19
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 186
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298e8274a0ef9fa40800000000000000
+      internalID: 5402628548104611986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_20
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 156
+        width: 45
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9700d8f4ed3f5420800000000000000
+      internalID: 2620881561789138847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_21
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 170
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a240cbf966bee20800000000000000
+      internalID: 3380908781511912077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_22
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 158
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5df122639ebcd5b0800000000000000
+      internalID: -5342185517752386212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_23
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 162
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b04bc03bddfd7a0800000000000000
+      internalID: -6350113188487099540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_24
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 145
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc432801307ad6180800000000000000
+      internalID: -9120450038751677235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_25
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 149
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62971774c49c16c0800000000000000
+      internalID: -4171295583319387538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_26
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 114
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72a5f1886252fba0800000000000000
+      internalID: -6056687940049460610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_27
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d329cc3797e9710800000000000000
+      internalID: 1701931247452962106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_28
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 147
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7d469928621bf20800000000000000
+      internalID: 3436570333021525936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_29
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 124
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4dc9c14c07901cb0800000000000000
+      internalID: -4895246716052583092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_30
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 128
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae074d23d8dd5560800000000000000
+      internalID: 7304232572174143138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_31
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 120
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39ecb8f854049ca0800000000000000
+      internalID: -6011174822456006341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_32
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 133
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec8576ce71bbed00800000000000000
+      internalID: 1003090500073655532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_33
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 115
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bece62cf1f5d220800000000000000
+      internalID: 2510178432616033071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_34
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 117
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98f01bf523b0c190800000000000000
+      internalID: -7944152766974199653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_35
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 123
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b07a1938da5c480800000000000000
+      internalID: -8879500309695100109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_36
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 120
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15e59edafe389470800000000000000
+      internalID: 8401534352056771869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_37
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 108
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8374d285fd0b3a990800000000000000
+      internalID: -7375857291399182536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_38
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 66
+        width: 27
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c80e3904c043e900800000000000000
+      internalID: 712484376767498440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_39
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 108
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1788e9dc5eb666450800000000000000
+      internalID: 6081666981551835249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_40
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 94
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90081044d308a30f0800000000000000
+      internalID: -1136454955335319543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_41
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 99
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4216b007774a6b150800000000000000
+      internalID: 5888074395721359652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_42
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 87
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba5c2597d090af50800000000000000
+      internalID: 6890666685471939249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_43
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 108
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2051da22f888bb380800000000000000
+      internalID: -8954413285752630014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_44
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 75
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0ca7c398d0c3230800000000000000
+      internalID: 3619783083575394507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_45
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 74
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655d28eac0fe612e0800000000000000
+      internalID: -2155272533903747754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_46
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 79
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d427e61afdd2ebba0800000000000000
+      internalID: -6071364809139522995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_47
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 87
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde41ae14d5b0e0d0800000000000000
+      internalID: -3395514196385771809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_48
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 71
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9164e42290f8330800000000000000
+      internalID: 3715198260550703528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_49
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 85
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6792d4486e64930800000000000000
+      internalID: 4127239564436272810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_50
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 78
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29e7345ec50f9450800000000000000
+      internalID: 6097598804217293101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_51
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 77
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab47c118383ddb90800000000000000
+      internalID: -7215549214510068822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_52
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 48
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539fba092e82832d0800000000000000
+      internalID: -3298841773493978827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_53
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 55
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2607bd9257b7190800000000000000
+      internalID: -7963642693438905658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_54
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 66
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010d4b9ad7ef8b450800000000000000
+      internalID: 6104909110572273680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_55
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 57
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dab0adbde321e50800000000000000
+      internalID: 6778549503122976067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_56
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 52
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2414d86f7ea355ea0800000000000000
+      internalID: -5884732570141376190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_57
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 44
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157686c56b7f96d20800000000000000
+      internalID: 3272418966867830609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_58
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 65
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228b0df915c9ca070800000000000000
+      internalID: 8119036102629701666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_59
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 61
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca599b0b4a83177f0800000000000000
+      internalID: -616649393982302804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_60
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 29
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57341662d0649dbb0800000000000000
+      internalID: -4910816896378387595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_61
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 39
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d1d7c595692bfa0800000000000000
+      internalID: -5786397260669707003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_62
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 54
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4333a8a935b472f90800000000000000
+      internalID: -6978526275140177100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_63
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 27
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a0d003d1233df90800000000000000
+      internalID: -6930140300651459963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_64
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 28
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c0de06e335990d0800000000000000
+      internalID: -3415607315004584828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_65
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 33
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcfc35841c5d2c00800000000000000
+      internalID: 877458745611582686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_66
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 20
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9447c02951a27e960800000000000000
+      internalID: 7631114365735564361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_67
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 15
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963b34bf2ceecd0e0800000000000000
+      internalID: -2243655993130765463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_68
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 10
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50dc0bfe2f374dc70800000000000000
+      internalID: 8994941843006344453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_69
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 0
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b92d2a763b9ae2a0800000000000000
+      internalID: -6707378036734613070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Comp 2_00020_70
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba8eaa8c4cf0f1b0800000000000000
+      internalID: -5624718528911340865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Comp 2_00020_0: -2660905206539675465
+      Comp 2_00020_1: -237262750606225984
+      Comp 2_00020_10: -6364631274501145993
+      Comp 2_00020_11: -2656175252936386647
+      Comp 2_00020_12: 9150928242894510291
+      Comp 2_00020_13: -5014999920969063259
+      Comp 2_00020_14: -6276617277422662012
+      Comp 2_00020_15: 2155446493569810393
+      Comp 2_00020_16: 4370161633301426811
+      Comp 2_00020_17: -1866637673279141486
+      Comp 2_00020_18: 2910421403247116952
+      Comp 2_00020_19: 5402628548104611986
+      Comp 2_00020_2: 513658456714013897
+      Comp 2_00020_20: 2620881561789138847
+      Comp 2_00020_21: 3380908781511912077
+      Comp 2_00020_22: -5342185517752386212
+      Comp 2_00020_23: -6350113188487099540
+      Comp 2_00020_24: -9120450038751677235
+      Comp 2_00020_25: -4171295583319387538
+      Comp 2_00020_26: -6056687940049460610
+      Comp 2_00020_27: 1701931247452962106
+      Comp 2_00020_28: 3436570333021525936
+      Comp 2_00020_29: -4895246716052583092
+      Comp 2_00020_3: -3371290871146725566
+      Comp 2_00020_30: 7304232572174143138
+      Comp 2_00020_31: -6011174822456006341
+      Comp 2_00020_32: 1003090500073655532
+      Comp 2_00020_33: 2510178432616033071
+      Comp 2_00020_34: -7944152766974199653
+      Comp 2_00020_35: -8879500309695100109
+      Comp 2_00020_36: 8401534352056771869
+      Comp 2_00020_37: -7375857291399182536
+      Comp 2_00020_38: 712484376767498440
+      Comp 2_00020_39: 6081666981551835249
+      Comp 2_00020_4: -9172458355858785067
+      Comp 2_00020_40: -1136454955335319543
+      Comp 2_00020_41: 5888074395721359652
+      Comp 2_00020_42: 6890666685471939249
+      Comp 2_00020_43: -8954413285752630014
+      Comp 2_00020_44: 3619783083575394507
+      Comp 2_00020_45: -2155272533903747754
+      Comp 2_00020_46: -6071364809139522995
+      Comp 2_00020_47: -3395514196385771809
+      Comp 2_00020_48: 3715198260550703528
+      Comp 2_00020_49: 4127239564436272810
+      Comp 2_00020_5: 1763764060213396389
+      Comp 2_00020_50: 6097598804217293101
+      Comp 2_00020_51: -7215549214510068822
+      Comp 2_00020_52: -3298841773493978827
+      Comp 2_00020_53: -7963642693438905658
+      Comp 2_00020_54: 6104909110572273680
+      Comp 2_00020_55: 6778549503122976067
+      Comp 2_00020_56: -5884732570141376190
+      Comp 2_00020_57: 3272418966867830609
+      Comp 2_00020_58: 8119036102629701666
+      Comp 2_00020_59: -616649393982302804
+      Comp 2_00020_6: -5335831790166190006
+      Comp 2_00020_60: -4910816896378387595
+      Comp 2_00020_61: -5786397260669707003
+      Comp 2_00020_62: -6978526275140177100
+      Comp 2_00020_63: -6930140300651459963
+      Comp 2_00020_64: -3415607315004584828
+      Comp 2_00020_65: 877458745611582686
+      Comp 2_00020_66: 7631114365735564361
+      Comp 2_00020_67: -2243655993130765463
+      Comp 2_00020_68: 8994941843006344453
+      Comp 2_00020_69: -6707378036734613070
+      Comp 2_00020_7: -9123150686298290329
+      Comp 2_00020_70: -5624718528911340865
+      Comp 2_00020_8: -5547193059227005313
+      Comp 2_00020_9: 2035193543924876010
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -54,17 +54,8 @@ public class CoinCollector : MonoBehaviour
             AudioSource.PlayClipAtPoint(coinToplamaSesi, transform.position);
         }
 
-        // Varsa animasyon tetikle, ardından nesneyi yok et
-        var animator = coinObjesi.GetComponent<Animator>();
-        if (animator != null)
-        {
-            animator.SetTrigger("Collect");
-            Destroy(coinObjesi, 0.35f);
-        }
-        else
-        {
-            Destroy(coinObjesi);
-        }
+        // NOT: Coin objesinin kendi CoinPickup script'i VFX'i oynatıp kendini yok edecek
+        // Bu yüzden burada Destroy çağırmıyoruz
     }
 
     private void GuncelleUI()
